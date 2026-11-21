@@ -35,7 +35,7 @@ Least squares is unbiased, but with collinear or numerous predictors its varianc
 ## Connect to class
 
 - **Session 6 deck**, *Ridge, lasso, elastic net*: bias–variance motivation, ridge closed form, lasso soft-thresholding in the orthonormal case, the exact glmnet objective, standardisation and `cv.glmnet` with fixed folds (`06-regularization.Rmd`).
-- **Lab 02, Parts 2.2–2.3** (`07-lab-part2-prostate.Rmd`): lasso on `prostate` with `glmnet` and an honest train/test comparison.
+- **Lab 02, Parts 2.2–2.3** (`07-lab-linear-models-diagnostics/07-lab-part2-prostate.Rmd`): lasso on `prostate` with `glmnet` and an honest train/test comparison.
 - **Differences:** Faraway uses `lm.ridge` and `lars`, not `glmnet`, and does not cover the **elastic net**; the deck does. Faraway's lasso examples are the state and meat data, not prostate.
 - PCR and PLS are not on the slides (optional reading).
 - Shrinkage returns in Sessions 21–24: a penalised spline is ridge regression with a roughness penalty $\lambda\lVert D_d\beta\rVert^2$ instead of $\lambda\lVert\beta\rVert^2$.

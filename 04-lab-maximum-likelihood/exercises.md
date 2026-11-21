@@ -3,7 +3,7 @@
 **Topic:** Lab 01, maximum likelihood in R
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-For pairs who finish the lab early, or as practice before Session 5. Use the lab data (`data/discoveries.csv`, `data/geyser.csv`).
+For pairs who finish the lab early, or as practice before Session 5. Use the lab data (`data/discoveries.csv`, `data/geyser.csv` in the lab repo, <https://github.com/iedaejin/bam-statmod-labs>, folder `Lab_01_Maximum_Likelihood/`; or `datasets::discoveries` and `MASS::geyser`).
 
 ---
 
@@ -30,7 +30,7 @@ For the two-component mixture fitted from start A in the lab:
 
 ## Task 3 (optional) — The EM algorithm for the same mixture
 
-This uses the optional EM frames of Session 3 and `03-maximum-likelihood/extras/04-em-algorithm/`. It is not examined.
+This uses the optional EM frames of Session 3. It is not examined.
 
 1. Implement EM for the two-component normal mixture on the waiting times, starting from $p=0.5$, $\mu=(55,80)$, $\sigma=(5,5)$.
 2. Monitor the observed-data log-likelihood $\sum_i\log\{p\phi(w_i;\mu_1,\sigma_1)+(1-p)\phi(w_i;\mu_2,\sigma_2)\}$. Compute it **before** you normalise the responsibilities. Stop when it increases by less than $10^{-8}$.

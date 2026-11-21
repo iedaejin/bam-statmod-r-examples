@@ -3,7 +3,7 @@
 **Course:** Statistical Modelling (BAM), IE University — Spring 2027
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Chapter numbers follow the editions listed in the syllabus; check them against the library copy.
+Chapter and section numbers refer to the editions listed in the syllabus; other editions may number sections differently.
 
 ## Required (revision)
 
@@ -15,7 +15,7 @@ Chapter numbers follow the editions listed in the syllabus; check them against t
 
 ## Practice
 
-- `../31-review-practice.Rmd` — reproduces the six problems of the review deck.
+- `31-review-practice.Rmd` — reproduces the six problems of the review deck.
 - Labs 03--08 (`Lab_03_GLMs` … `Lab_08_Survival`): Part II uses the same functions.
 
 ## Optional

@@ -1,6 +1,6 @@
 # Session 1 — Matrix algebra for linear models
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Plain-script version of 01-matrix-algebra.Rmd (same code). Run from r-examples/:  Rscript 01-matrix-algebra.R
+# Plain-script version of 01-matrix-algebra.Rmd (same code). Run from this folder:  Rscript 01-matrix-algebra.R
 
 # The matrix operations we use all term, applied to one regression: `mpg` on `wt` and `hp` in the built-in `mtcars` data. Notation: $X$ is the $n \times p$ design matrix **including** the intercept column, so here $n = 32$ and $p = 3$.
 

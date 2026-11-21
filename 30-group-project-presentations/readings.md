@@ -7,9 +7,9 @@
 
 | Source | Sections | Focus |
 |------|----------|--------|
-| `group-work/rubric.md` | Section 2 (presentation) | What is scored today |
-| `group-work/project-brief.md` | Sections 5–7 | Required components and deliverables |
-| `30-peer-feedback-form.md` | all | The form you complete for every other group |
+| Rubric (Blackboard) | Section 2 (presentation) | What is scored today |
+| Project brief (Blackboard) | Sections 5–7 | Required components and deliverables |
+| `30-peer-feedback-form` (handed out on Blackboard) | all | The form you complete for every other group |
 
 ## Before the session
 

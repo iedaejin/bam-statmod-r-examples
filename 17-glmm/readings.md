@@ -3,7 +3,7 @@
 **Topic:** Generalized linear mixed models: definition, likelihood approximations, conditional vs marginal effects
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Section numbers follow the editions listed in the syllabus. Check them against the library copy.
+Chapter and section numbers refer to the editions listed in the syllabus; other editions may number sections differently.
 
 ## Required
 
@@ -31,8 +31,8 @@ Section numbers follow the editions listed in the syllabus. Check them against t
 
 ## Study pack
 
-- `17-exercises.md`
-- R examples: `../17-cbpp-glmm.Rmd`, `../17-marginal-vs-conditional.Rmd`, `../17-poisson-olre.Rmd`
+- `exercises.md`
+- R examples: `17-cbpp-glmm.Rmd`, `17-marginal-vs-conditional.Rmd`, `17-poisson-olre.Rmd`
 
 ## Next
 

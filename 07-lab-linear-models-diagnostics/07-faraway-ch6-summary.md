@@ -42,8 +42,8 @@ Problems fall into three groups: the **errors** (independence, constant variance
 ## Connect to class
 
 - **Session 5 deck**, section *Diagnostics*: the same formulas and the same `savings` numbers (Zambia 2.85 vs 3.53; Libya, Japan, Zambia as the largest Cook's distances). The deck also gives screening guides for $D_i$ ($F_{p,n-p}$ median, $4/n$); Faraway uses half-normal plots instead of cut-offs.
-- **Session 7 / Lab 02, Part 1** (`07-lab-part1-savings.Rmd`): the four default plots, leverage, outlier test and influence, exactly as in 6.1–6.2.
-- **Session 8**, Problem 4 (`08-diagnostics-teengamb.Rmd`): diagnose a `teengamb` fit from plots and summary numbers.
+- **Session 7 / Lab 02, Part 1** (`07-lab-linear-models-diagnostics/07-lab-part1-savings.Rmd`): the four default plots, leverage, outlier test and influence, exactly as in 6.1–6.2.
+- **Session 8**, Problem 4 (`08-exercises-linear-models/08-diagnostics-teengamb.Rmd`, released after Session 08): diagnose a `teengamb` fit from plots and summary numbers.
 - Added-variable plots are the Frisch–Waugh–Lovell result from the Session 6 deck.
 - Serial correlation anticipates the dependence handled by mixed models (Sessions 15–19).
 

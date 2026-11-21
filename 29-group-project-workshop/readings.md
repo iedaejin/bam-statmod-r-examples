@@ -7,12 +7,12 @@
 
 | Source | Sections | Focus |
 |------|----------|--------|
-| `group-work/project-brief.md` | all | Required components, deliverables, GenAI policy |
-| `group-work/rubric.md` | Sections 1–3 | How the report and the presentation are graded |
+| Project brief (Blackboard) | all | Required components, deliverables, GenAI policy |
+| Rubric (Blackboard) | Sections 1–3 | How the report and the presentation are graded |
 | Faraway (2014), *Linear Models with R*, 2nd ed. | Ch. 6 (Diagnostics), Ch. 7 (Problems with the predictors) | Residual plots, leverage and influence, collinearity |
 | Wood (2017), *Generalized Additive Models*, 2nd ed. | Ch. 3.1 (GLM theory: deviance, AIC, residuals); Ch. 7 (GAMs in practice: `mgcv`), the sections on model checking | Diagnostics and comparison for the model classes you are using |
 
-Check chapter and section numbers against the library edition.
+Chapter and section numbers refer to the editions listed in the syllabus; other editions may number sections differently.
 
 ## Optional
 
@@ -29,7 +29,7 @@ Check chapter and section numbers against the library edition.
 
 - Upload your draft (PDF) to Blackboard by 23:59 the day before Session 29.
 - Bring a laptop with the code that produces the draft.
-- Read the peer-review checklist (`29-exercises.md`, Part A) before class.
+- Read the peer-review checklist (`exercises.md`, Part A) before class.
 
 ## Next
 

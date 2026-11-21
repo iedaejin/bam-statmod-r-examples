@@ -93,7 +93,8 @@ lag1 <- function(r) {                   # within-boy lag-1 correlation
   d <- split(r, ox$Subject)
   cor(unlist(lapply(d, function(v) v[-length(v)])), unlist(lapply(d, function(v) v[-1])))
 }
-c(random_intercept = lag1(r1), random_slope = lag1(r2))
+r3 <- residuals(m3)
+c(random_intercept = lag1(r1), random_slope = lag1(r2), factor_smooth = lag1(r3))
 qqnorm(coef(m1)[grep("Subject", names(coef(m1)))], main = "Predicted random intercepts")
 qqline(coef(m1)[grep("Subject", names(coef(m1)))])
 ```

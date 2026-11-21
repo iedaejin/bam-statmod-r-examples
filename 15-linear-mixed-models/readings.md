@@ -3,13 +3,11 @@
 **Topic:** Linear mixed models: grouped data, fixed vs random effects, random intercepts and slopes, variance components
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Section numbers follow the editions listed in the syllabus. Check them against the library copy.
-
 ## Required
 
 | Text | Sections | Focus |
 |------|----------|-------|
-| Wood (2017), *Generalized Additive Models: An Introduction with R*, 2nd ed. | Ch. 2.1–2.3 | 2.1: mixed models for balanced data (the one-way random-effects model, why it is a model for the covariance); 2.3: the general LMM $y = X\beta + Zb + \varepsilon$ and its marginal distribution |
+| Wood (2017), *Generalized Additive Models: An Introduction with R*, 2nd ed. | Ch. 2 (first parts: mixed models for balanced data; the general LMM) | Mixed models for balanced data (the one-way random-effects model, why it is a model for the covariance); then the general LMM $y = X\beta + Zb + \varepsilon$ and its marginal distribution. The rest of Ch. 2 is Session 16 |
 | Pawitan (2001), *In All Likelihood* | Ch. 17, first sections (simple random-effects models; normal linear mixed models) | The one-way random-effects model, variance components and the likelihood view of random effects |
 
 ## Optional
@@ -30,8 +28,8 @@ Section numbers follow the editions listed in the syllabus. Check them against t
 
 ## Study pack
 
-- `15-exercises.md` — exercises for this session
-- R examples: `../15-pooling.Rmd`, `../15-random-intercept-slope.Rmd`
+- `exercises.md` — exercises for this session
+- R examples: `15-pooling.Rmd`, `15-random-intercept-slope.Rmd`
 
 ## Next
 

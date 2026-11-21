@@ -3,7 +3,7 @@
 **Topic:** Linear models in theory — matrix formulation, least squares, inference, diagnostics, prediction
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Chapter numbers follow the editions below. Check section numbers against the library copy.
+Chapter and section numbers refer to the editions below; other editions may number sections differently.
 
 ## Required
 

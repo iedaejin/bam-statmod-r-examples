@@ -45,8 +45,8 @@ Notation: Pawitan uses $y$ for the observed (incomplete) data and $x$ for the co
 
 ## Connect to class
 
-- **Session 3 slides:** "Further reading (optional): the EM algorithm" and "EM for a two-component normal mixture (optional)". Material in `03-maximum-likelihood/extras/04-em-algorithm/`.
-- **Session 4:** Extension Task 3 in `04-lab-maximum-likelihood/04-exercises.md` asks you to implement EM for the geyser mixture and compare it with `optim()`. Pawitan's §12.5 is the reference.
+- **Session 3 slides:** "Further reading (optional): the EM algorithm" and "EM for a two-component normal mixture (optional)".
+- **Session 4:** Extension Task 3 in `04-lab-maximum-likelihood/exercises.md` asks you to implement EM for the geyser mixture and compare it with `optim()`. Pawitan's §12.5 is the reference.
 - **What the slides add:** the stopping-rule warning (monitor the log-likelihood computed *before* normalising the responsibilities). The lab also covers label switching and the unbounded likelihood when one $\sigma_k\to0$ at a tied value. The chapter does not discuss these degeneracies.
 - **Later:** §12.8 previews the BLUP formulas of Session 16.
 

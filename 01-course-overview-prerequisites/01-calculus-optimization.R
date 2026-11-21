@@ -1,6 +1,6 @@
 # Session 1 — Derivatives and optimization
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Plain-script version of 01-calculus-optimization.Rmd (same code). Run from r-examples/:  Rscript 01-calculus-optimization.R
+# Plain-script version of 01-calculus-optimization.Rmd (same code). Run from this folder:  Rscript 01-calculus-optimization.R
 
 # Maximum likelihood (session 3) means finding where a derivative is zero, and its standard errors come from the second derivative. This file shows the tools we use: symbolic derivatives, second-order Taylor expansions, numerical optimization, and numerical checks of a gradient and a Hessian.
 

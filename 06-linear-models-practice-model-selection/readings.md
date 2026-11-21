@@ -3,7 +3,7 @@
 **Topic:** Linear models in practice and model selection
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Chapter numbers follow Faraway (2014), 2nd ed. Check section numbers against the library copy.
+Chapter and section numbers refer to Faraway (2014), 2nd ed.; other editions may number sections differently.
 
 ## Required
 

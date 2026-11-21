@@ -11,8 +11,6 @@
 | Pawitan (2001) | Ch. 8 — Score function and Fisher information | $\mathbb E[S]=0$, $\mathrm{Var}[S]=\mathcal I$; observed vs expected information |
 | Pawitan (2001) | Ch. 9 — Large-sample results | Asymptotic normality of the MLE; Wald, score and LR tests; why they agree as $n\to\infty$ |
 
-Section numbers vary between printings; check them against the library copy.
-
 ## Optional
 
 | Text | Chapter | Why |

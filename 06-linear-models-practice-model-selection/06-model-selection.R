@@ -1,6 +1,6 @@
 # Session 06 — Model selection with AIC, BIC and Mallows' Cp
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Same code as 06-model-selection.Rmd. Run from r-examples/:  Rscript 06-model-selection.R
+# Same code as 06-model-selection.Rmd. Run from this folder:  Rscript 06-model-selection.R
 
 
 

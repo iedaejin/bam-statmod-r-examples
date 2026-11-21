@@ -3,7 +3,7 @@
 **Topic:** Censored and survival data
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Section and page numbers are from Pawitan (2001), *In All Likelihood*, Oxford University Press (checked against the 2001 printing). Check them against the library edition before publishing.
+Section and page numbers are from Pawitan (2001), *In All Likelihood*, Oxford University Press; other printings may differ slightly.
 
 ## Required
 
@@ -42,7 +42,7 @@ Note on notation: Pawitan parametrises the exponential by its mean $\theta$; we 
 
 ## Next
 
-**Session 29 — Group-project workshop.** Bring your draft report (see `group-work/`).
+**Session 29 — Group-project workshop.** Bring your draft report (see the project brief on Blackboard).
 
 ## Reading summaries
 

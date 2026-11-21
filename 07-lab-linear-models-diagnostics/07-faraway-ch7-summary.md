@@ -32,7 +32,7 @@ The linear model treats $X$ as fixed and exactly known. If a predictor is measur
 ## Connect to class
 
 - **Session 6 deck**, "Including too much: collinearity and VIF": the same variance formula and the VIFs of the `savings` predictors.
-- **Lab 02, Part 1.5** (`07-lab-part1-savings.Rmd`): VIFs with `car::vif()`; Faraway uses `faraway::vif()` on the model matrix. Same numbers, different packages.
+- **Lab 02, Part 1.5** (`07-lab-linear-models-diagnostics/07-lab-part1-savings.Rmd`): VIFs with `car::vif()`; Faraway uses `faraway::vif()` on the model matrix. Same numbers, different packages.
 - Ridge regression in Session 6 and Faraway Section 11.3 is the estimation-side answer to 7.3.
 - **Session 20**: the ill-conditioning of raw polynomial columns is collinearity in a different guise; `poly()` removes the numerical problem, as rescaling does here.
 - The deck uses $\kappa$ for the ridge penalty in Session 6; do not confuse it with the condition number.

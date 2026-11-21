@@ -1,6 +1,6 @@
 # Session 1 — Probability distributions in R
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Plain-script version of 01-distributions.Rmd (same code). Run from r-examples/:  Rscript 01-distributions.R
+# Plain-script version of 01-distributions.Rmd (same code). Run from this folder:  Rscript 01-distributions.R
 
 # Every distribution in R has four functions: `d` (density or mass), `p` (CDF), `q` (quantile) and `r` (random draws). The distributions below come back all term: the binomial and Poisson in GLMs (sessions 9–12), the normal in linear and mixed models (sessions 5–8 and 15–19), the exponential and gamma in GLMs and survival (session 28).
 

@@ -1,6 +1,6 @@
 # Breiman (2001) — Statistical Modeling: The Two Cultures
 
-**Session(s):** 2 (also useful for 6 and 20–24)  ·  **Source:** Breiman, L. (2001), "Statistical Modeling: The Two Cultures", *Statistical Science* 16(3), pp. 199–231 (paper pp. 199–215; comments by D. R. Cox, B. Efron, B. Hoadley and E. Parzen, and rejoinder, pp. 216–231). PDF: `breiman2001.pdf`.
+**Session(s):** 2 (also useful for 6 and 20–24)  ·  **Source:** Breiman, L. (2001), "Statistical Modeling: The Two Cultures", *Statistical Science* 16(3), pp. 199–231 (paper pp. 199–215; comments by D. R. Cox, B. Efron, B. Hoadley and E. Parzen, and rejoinder, pp. 216–231). doi:10.1214/ss/1009213726 (IE Library).
 **Reading time:** ~60 min for the paper, ~40 min for the discussion  ·  **Level:** core (Sections 1–5 and 12); optional (Sections 6–11 and the discussion)
 
 ## Why read it
@@ -44,7 +44,7 @@ Nature turns inputs $x$ into responses $y$ inside a black box. We analyse data t
 
 ## Connect to class
 - Deck 02, "Breiman (2001): two cultures of statistical modelling" and "Explanation vs prediction". The New Haven hold-out check ("A predictive check on New Haven", `02-nhtemp-two-models.Rmd`) is Section 5.4 in action: the trend model fits the training years better but predicts the last ten years worse.
-- Reading question 5 in `02-readings.md` sets Breiman's Section 5.2 against your residual plots, line-up and hold-out check.
+- Reading question 5 in `readings.md` sets Breiman's Section 5.2 against your residual plots, line-up and hold-out check.
 - The course stays mostly in the data-modelling culture but borrows predictive checks: AIC/BIC and ridge/lasso (Session 6), cross-validation and GCV for smoothing (Sessions 20–24). Trees, forests and SVMs are not covered.
 
 ## Read carefully / safe to skim

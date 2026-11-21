@@ -9,7 +9,7 @@
 |------|----------|-------|
 | Wood (2017), *Generalized Additive Models: An Introduction with R*, 2nd ed. | Ch. 3.1: the sections on fitting GLMs, the large-sample distribution of $\hat\beta$, comparing models, estimating $\phi$ (Pearson), residuals and quasi-likelihood; Ch. 3.2 (geometry of IRLS) | The IRLS derivation, deviance and LR tests, Pearson estimate of $\phi$, quasi-likelihood |
 
-Check section numbers against the library copy.
+Chapter and section numbers refer to the editions listed in the syllabus; other editions may number sections differently.
 
 ## Optional
 

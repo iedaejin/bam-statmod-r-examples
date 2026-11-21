@@ -1,6 +1,6 @@
 # Session 05 — Diagnostics and prediction
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Same code as 05-diagnostics-prediction.Rmd. Run from r-examples/:  Rscript 05-diagnostics-prediction.R
+# Same code as 05-diagnostics-prediction.Rmd. Run from this folder:  Rscript 05-diagnostics-prediction.R
 
 
 

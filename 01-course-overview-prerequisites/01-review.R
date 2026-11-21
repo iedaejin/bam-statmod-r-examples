@@ -1,7 +1,7 @@
 # Session 1 — Review of prerequisites as one script
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
 # Same steps as 01-distributions.Rmd, 01-matrix-algebra.Rmd and 01-calculus-optimization.Rmd,
-# in the order of the slides. Run from r-examples/:  Rscript 01-review.R
+# in the order of the slides. Run from this folder:  Rscript 01-review.R
 
 # Distributions: d, p, q, r -------------------------------------------------
 print(pnorm(1.96) - pnorm(-1.96))         # P(|Z| < 1.96) = 0.95

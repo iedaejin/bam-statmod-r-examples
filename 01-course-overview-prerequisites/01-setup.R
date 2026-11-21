@@ -1,6 +1,6 @@
 # Session 1 — Setup
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Plain-script version of 01-setup.Rmd (same code). Run from r-examples/:  Rscript 01-setup.R
+# Plain-script version of 01-setup.Rmd (same code). Run from this folder:  Rscript 01-setup.R
 
 # Run this once at the start of the course. It installs every package used in the R examples and labs. On Posit Cloud or GitHub Codespaces the course project already has most of them; run the check at the end anyway.
 

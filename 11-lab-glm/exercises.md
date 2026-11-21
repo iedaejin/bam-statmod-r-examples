@@ -3,7 +3,7 @@
 **Topic:** Lab 03 extensions
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-These tasks extend Lab 03. They are not graded; solutions are discussed in Session 12.
+These tasks extend Lab 03. They are not graded and there is no printed key. Bring your results to Session 12 and compare them with a neighbour.
 
 ## Task 1 — Cross-validated threshold
 

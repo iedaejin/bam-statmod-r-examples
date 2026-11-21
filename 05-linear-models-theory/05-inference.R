@@ -1,6 +1,6 @@
 # Session 05 — Inference for linear-model coefficients
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Same code as 05-inference.Rmd. Run from r-examples/:  Rscript 05-inference.R
+# Same code as 05-inference.Rmd. Run from this folder:  Rscript 05-inference.R
 
 
 

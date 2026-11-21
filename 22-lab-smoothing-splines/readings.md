@@ -4,7 +4,7 @@
 **Course:** Statistical Modelling (BAM), Spring 2027
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Chapter numbers follow the editions listed in the syllabus. Check section numbers against the library copy.
+Chapter and section numbers refer to the editions listed in the syllabus; other editions may number sections differently.
 
 ## Required
 

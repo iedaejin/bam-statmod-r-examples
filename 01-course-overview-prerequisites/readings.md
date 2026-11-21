@@ -3,7 +3,7 @@
 **Topic:** Course introduction and prerequisite review
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Chapter and section numbers follow the editions in the syllabus. Check them against the library copy before publishing.
+Chapter and section numbers follow the editions in the syllabus.
 
 ## Required
 
@@ -19,7 +19,7 @@ Chapter and section numbers follow the editions in the syllabus. Check them agai
 | Pawitan (2001) | Ch. 4, §4.1, 4.4, 4.8 | Binomial, Poisson and continuous models seen through the likelihood. A preview of session 3. |
 | Faraway (2014) | Ch. 2, §2.1–2.4 | Matrix form of the linear model and least-squares estimation (session 5). |
 | Kutner, Nachtsheim, Neter & Li (2005), *Applied Linear Statistical Models*, 5th ed. | Ch. 5 | Matrix approach to simple linear regression: random vectors, $\mathbb E[AY]$, $\mathrm{Var}(AY)$, normal equations. The most gentle matrix review. |
-| Wood (2017), *Generalized Additive Models*, 2nd ed. | Appendix "Some matrix algebra" (Appendix B in the 2nd ed.; check) | Covariance matrices, QR, Cholesky, eigen and singular value decompositions. A reference for the whole term. |
+| Wood (2017), *Generalized Additive Models*, 2nd ed. | Appendix "Some matrix algebra" | Covariance matrices, QR, Cholesky, eigen and singular value decompositions. A reference for the whole term. |
 
 ## What to focus on
 
@@ -37,8 +37,8 @@ Chapter and section numbers follow the editions in the syllabus. Check them agai
 
 ## Study pack
 
-- `01-diagnostic-review.md` — 10 ungraded questions (done in class).
-- `01-exercises.md` — 8 exercises (derivations, hand computation, R).
+- `01-diagnostic-review` (handed out on Blackboard) — 10 ungraded questions (done in class).
+- `exercises.md` — 8 exercises (derivations, hand computation, R).
 - R examples: `01-setup.Rmd`, `01-distributions.Rmd`, `01-matrix-algebra.Rmd`, `01-calculus-optimization.Rmd` (each with a plain `.R` version) and the one-script summary `01-review.R`.
 
 ## Reading summaries

@@ -3,8 +3,7 @@
 **Course:** Statistical Modelling (BAM), IE University — Spring 2027
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Chapter numbers follow the editions listed in the syllabus. Check section numbers
-against the library copy.
+Chapter and section numbers refer to the editions listed in the syllabus; other editions may number sections differently.
 
 ## Required (revision, not new reading)
 
@@ -16,8 +15,8 @@ against the library copy.
 
 ## Practice
 
-- `13-practice-problems.md` — a full mock midterm (5 problems, 100 points, 2 hours). Do it under exam conditions.
-- The exercise sessions: `08-exercises-linear-models/08-exercises.md` and `12-exercises-glm/12-exercises.md`.
+- `13-practice-problems` (handed out on Blackboard) — a full mock midterm (5 problems, 100 points, 2 hours). Do it under exam conditions.
+- The exercise sessions: `08-exercises-linear-models/exercises.md` and `12-exercises-glm/exercises.md`.
 - `13-review-practice.Rmd` — checks every number of the review deck in R (for practice only; the midterm uses no software).
 
 ## Optional

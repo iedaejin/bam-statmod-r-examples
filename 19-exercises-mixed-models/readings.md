@@ -28,8 +28,8 @@
 
 ## Study pack
 
-- `19-exercises.md` — the problems of the session
-- R checks: `../19-exercise-checks.Rmd`
+- `exercises.md` — the problems of the session
+- R checks: `19-exercise-checks.Rmd`
 
 ## Next
 

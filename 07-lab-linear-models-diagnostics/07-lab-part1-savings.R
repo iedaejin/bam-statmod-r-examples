@@ -1,6 +1,6 @@
 # Session 07 — Lab 02 walk-through, Part 1: inference and diagnostics
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Same code as 07-lab-part1-savings.Rmd. Run from r-examples/:  Rscript 07-lab-part1-savings.R
+# Same code as 07-lab-part1-savings.Rmd. Run from this folder:  Rscript 07-lab-part1-savings.R
 
 
 

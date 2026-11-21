@@ -36,7 +36,7 @@ Smaller models are preferred when they fit about as well (Occam's razor): unnece
 
 - **Session 6 deck**, *Model selection*: AIC and BIC with what each targets (AIC: expected KL divergence, efficient for prediction; BIC: consistent), `AIC()` vs `extractAIC()`, $C_p$, and a simulation showing invalid post-selection $p$-values. Faraway does not discuss BIC's consistency; the deck does.
 - **Data:** the deck and Lab 02 use `faraway::prostate`; Faraway's text uses the US state data, and prostate appears only in his end-of-chapter exercises.
-- `06-model-selection.Rmd` and **Lab 02, Part 2.1** (`07-lab-part2-prostate.Rmd`) run `step()` with `k = 2` and `k = log(n)` on a training split, then compare on test data, which goes beyond Faraway's in-sample criteria.
+- `06-model-selection.Rmd` and **Lab 02, Part 2.1** (`07-lab-linear-models-diagnostics/07-lab-part2-prostate.Rmd`) run `step()` with `k = 2` and `k = log(n)` on a training split, then compare on test data, which goes beyond Faraway's in-sample criteria.
 - The hierarchy principle is the deck's "Hierarchical principle" frame (Session 6) and reappears for polynomials in Faraway 9.4 and Session 20.
 - **Session 8**, Problem 5, asks you to choose models for an explanatory and a predictive question from a table of $R_a^2$, AIC, BIC and LOOCV.
 

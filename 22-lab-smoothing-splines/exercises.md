@@ -3,7 +3,7 @@
 **Topic:** Smoothing and splines in practice (after Lab 05)
 **Course:** Statistical Modelling (BAM), Spring 2027
 
-These tasks extend the lab. Exercises 1–3 use R on `MASS::mcycle`; exercise 4 is a pencil-and-paper problem in exam style. They replace the separate "exercises on smoothing" session of the old plan (folder `extras/25-exercises-smoothing/`).
+These tasks extend the lab. Exercises 1–3 use R on `MASS::mcycle`; exercise 4 is a pencil-and-paper problem in exam style.
 
 ---
 

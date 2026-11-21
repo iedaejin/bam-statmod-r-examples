@@ -51,7 +51,7 @@ Notation: Pawitan writes data as $x$ (we use $y$) and uses $f(\cdot)$ genericall
 - The slides' **"Variability vs uncertainty"** ($\sigma$ vs $\mathrm{se}(\hat\theta)$) lives entirely *inside* Pawitan's stochastic uncertainty. His inductive uncertainty matches the slides on model choice and on **data quality** (measurement error, missingness, selection bias).
 - Breiman (2001), the other Session 2 reading, adds the prediction-oriented view to Pawitan's data-modelling view.
 - **Session 1** is a prerequisite review; its "Preview of session 3" slide points ahead to Ch. 2.
-- R: `02-intro-statistical-modelling/02-nhtemp-two-models.Rmd` and `02-simulate-from-model.Rmd` treat a model as a data-generating process.
+- R: `02-intro-statistical-modelling/02-nhtemp-two-models.Rmd` and `02-intro-statistical-modelling/02-simulate-from-model.Rmd` treat a model as a data-generating process.
 
 ## Read carefully / safe to skim
 

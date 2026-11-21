@@ -1,6 +1,6 @@
 # Session 07 — Lab 02 walk-through, Part 2: selection and the lasso
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Same code as 07-lab-part2-prostate.Rmd. Run from r-examples/:  Rscript 07-lab-part2-prostate.R
+# Same code as 07-lab-part2-prostate.Rmd. Run from this folder:  Rscript 07-lab-part2-prostate.R
 
 
 
@@ -18,6 +18,8 @@ stopifnot(length(intersect(rownames(train), rownames(test))) == 0)
 full_tr <- lm(lpsa ~ ., data = train)
 m_aic <- step(full_tr, trace = 0)
 formula(m_aic)
+m_bic <- step(full_tr, k = log(nrow(train)), trace = 0)   # BIC penalty
+formula(m_bic)
 
 
 ## ----lasso, fig.width=9, fig.height=4-----------------------------------------
@@ -37,6 +39,7 @@ mse <- function(pred) mean((test$lpsa - pred)^2)
 round(c(null      = mse(mean(train$lpsa)),
         ols_full  = mse(predict(full_tr, test)),
         step_aic  = mse(predict(m_aic, test)),
+        step_bic  = mse(predict(m_bic, test)),
         lasso_min = mse(predict(cv, x_te, s = "lambda.min")),
         lasso_1se = mse(predict(cv, x_te, s = "lambda.1se"))), 3)
 x_all <- as.matrix(prostate[, names(prostate) != "lpsa"])

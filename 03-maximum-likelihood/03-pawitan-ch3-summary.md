@@ -37,7 +37,7 @@ Notation: Pawitan writes the parameter of interest as $\theta$ and the nuisance 
 ## Connect to class
 
 - **Session 3 slides:** "Deriving MLEs: normal with two parameters" and "Two parameters: the information matrix" are Pawitan's normal example on the New Haven data, including the warning to take square roots of the diagonal **of the inverse**. "Several parameters: profile likelihood" uses the same profile $\ell_p(\mu)=-\tfrac n2\log\hat\sigma^2(\mu)$; "Profile likelihood: the ridge of the surface" is the contour plot of Figure 3.1 for `nhtemp`. "Example: gamma model for aircondit" profiles out the rate exactly as in Example 3.8.
-- **Session 4:** Extension Task 2 in `04-lab-maximum-likelihood/04-exercises.md` (profile-likelihood interval for $\mu_1$ in the five-parameter normal mixture) applies §3.4.
+- **Session 4:** Extension Task 2 in `04-lab-maximum-likelihood/exercises.md` (profile-likelihood interval for $\mu_1$ in the five-parameter normal mixture) applies §3.4.
 - **Later:** AIC returns in Session 6 (model selection; Pawitan derives it properly in Ch. 13). Sufficiency reappears with the exponential family and GLMs (Session 9).
 - **Reading list note:** the Session 3 reading list mentions "invariance, reparametrization" under Ch. 3. In the book these are §2.8–2.9 (Ch. 2).
 

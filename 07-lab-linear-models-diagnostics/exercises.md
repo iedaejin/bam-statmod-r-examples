@@ -3,7 +3,7 @@
 **Topic:** Linear models, diagnostics and selection in R
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-These build on `lab.qmd`. They are not graded; bring your results to Session 8.
+These build on `lab.qmd`. They are not graded and there is no printed key; bring your results to Session 8 and compare them in class.
 
 ## 1. Partial-residual plots for the savings model
 

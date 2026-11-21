@@ -1,6 +1,6 @@
 # Session 05 — Least squares in matrix form
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Same code as 05-least-squares.Rmd. Run from r-examples/:  Rscript 05-least-squares.R
+# Same code as 05-least-squares.Rmd. Run from this folder:  Rscript 05-least-squares.R
 
 
 

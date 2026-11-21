@@ -30,7 +30,7 @@ Review the Session 3 slides and `03-numerical-optimization.Rmd` before the lab.
 
 - Lab: `R Labs/bam-statmod-labs/Lab_01_Maximum_Likelihood/` — https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_01_Maximum_Likelihood
 - R examples: `04-mle-toolkit.Rmd`, `04-mixture-starts.Rmd`
-- Extension tasks: `04-exercises.md`
+- Extension tasks: `exercises.md`
 
 ## Reading summaries
 

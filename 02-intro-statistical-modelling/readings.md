@@ -3,7 +3,7 @@
 **Topic:** Introduction to statistical modelling
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Section and page numbers refer to Pawitan (2001), *In All Likelihood: Statistical Modelling and Inference Using Likelihood*, Oxford University Press. Check them against the library copy.
+Section and page numbers refer to Pawitan (2001), *In All Likelihood: Statistical Modelling and Inference Using Likelihood*, Oxford University Press.
 
 ## Required
 
@@ -14,7 +14,7 @@ Section and page numbers refer to Pawitan (2001), *In All Likelihood: Statistica
 | Pawitan (2001) | 1.3 Statistical uncertainty: inevitable controversies | 6–8 | **Stochastic vs inductive uncertainty**; why more data reduce one but not the other |
 | Breiman (2001), "Statistical Modeling: The Two Cultures", *Statistical Science* 16(3), 199–231 | Sections 1–5 and 12 | 199–204, 214–215 | The black box; data modelling vs algorithmic modelling; how each culture validates a model |
 
-The PDF of Breiman (2001) is in `breiman2001.pdf`.
+The paper is available through the IE Library (doi:10.1214/ss/1009213726).
 
 ## Optional
 

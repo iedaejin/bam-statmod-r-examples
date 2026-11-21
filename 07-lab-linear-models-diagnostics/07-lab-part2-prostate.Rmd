@@ -28,6 +28,8 @@ stopifnot(length(intersect(rownames(train), rownames(test))) == 0)
 full_tr <- lm(lpsa ~ ., data = train)
 m_aic <- step(full_tr, trace = 0)
 formula(m_aic)
+m_bic <- step(full_tr, k = log(nrow(train)), trace = 0)   # BIC penalty
+formula(m_bic)
 ```
 
 ## Lasso with fixed folds
@@ -51,6 +53,7 @@ mse <- function(pred) mean((test$lpsa - pred)^2)
 round(c(null      = mse(mean(train$lpsa)),
         ols_full  = mse(predict(full_tr, test)),
         step_aic  = mse(predict(m_aic, test)),
+        step_bic  = mse(predict(m_bic, test)),
         lasso_min = mse(predict(cv, x_te, s = "lambda.min")),
         lasso_1se = mse(predict(cv, x_te, s = "lambda.1se"))), 3)
 x_all <- as.matrix(prostate[, names(prostate) != "lpsa"])

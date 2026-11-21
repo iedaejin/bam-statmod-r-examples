@@ -42,7 +42,7 @@ Course notation: hazard $h(t)$ (Pawitan $\lambda(t)$), event indicator $\delta_i
 - The person-time rate is the offset idea of Session 9.
 
 ## Read carefully / safe to skim
-- **Read carefully:** 11.5, 11.6 and 11.7. These match the Session 28 reading list and the reading questions in `28-readings.md` (the rat data, the toy Kaplan–Meier table, censored subjects in the partial likelihood, $\hat\beta_1=-0.569$ vs 0.84).
+- **Read carefully:** 11.5, 11.6 and 11.7. These match the Session 28 reading list and the reading questions in `readings.md` (the rat data, the toy Kaplan–Meier table, censored subjects in the partial likelihood, $\hat\beta_1=-0.569$ vs 0.84).
 - **Optional:** 11.10, which links Cox regression, Poisson GLMs and the profile likelihood of Ch. 10.
 - **Skim or skip:** 11.1–11.4 and 11.8–11.9.
 

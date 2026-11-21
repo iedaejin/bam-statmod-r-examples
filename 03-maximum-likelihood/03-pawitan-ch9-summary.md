@@ -49,7 +49,7 @@ Notation: Pawitan's $W$ is the **likelihood ratio** statistic (our $\mathrm{LR}$
 ## Connect to class
 
 - **Session 3 slides:** "Why $\hat\theta$ is approximately normal" is the proof of Theorem 9.7; "Properties of the MLE" lists the same regularity conditions; "Three tests of $H_0:\theta=\theta_0$" uses $\mathcal I(\theta_0)$ for the score test and $I(\hat\theta)$ for Wald, as in §9.2 and §9.4; "General LR test" is Theorem 9.8.
-- **Lab 01 (Session 4):** the exponential vs gamma LR test for `geyser` ($\chi^2_1$, one restriction) and the Wald vs LR intervals for `discoveries`. R: `03-wald-score-lr.Rmd`, `04-mle-toolkit.Rmd`.
+- **Lab 01 (Session 4):** the exponential vs gamma LR test for `geyser` ($\chi^2_1$, one restriction) and the Wald vs LR intervals for `discoveries`. R: `03-wald-score-lr.Rmd` (this session), `04-lab-maximum-likelihood/04-mle-toolkit.Rmd`.
 - **What the book does not cover:** Pawitan lists "not a boundary parameter" and identifiability as *assumptions*. He does not discuss what happens when they fail. The slides' boundary example ($y=0$), the non-identifiable ridge, and the Lab 01 warning that the LR test of one vs two mixture components is not $\chi^2$ come from class material, not from this chapter.
 - **Later:** deviance and analysis-of-deviance tests (Session 10) are §9.11–9.12. The random-effects example foreshadows variance components at the boundary (Sessions 15–16).
 

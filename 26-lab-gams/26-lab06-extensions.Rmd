@@ -27,6 +27,16 @@ AIC(g_add, g_ti)
 summary(g_ti)$s.table
 ```
 
+Ratio of **mean** ozone at 90 vs 70 °F (Wind 10, Solar.R 207), with a 95% interval from the linear-predictor matrix.
+
+```{r ratio}
+nd <- data.frame(Solar.R = 207, Wind = 10, Temp = c(70, 90))
+Xp <- predict(g_ti, nd, type = "lpmatrix")
+d  <- Xp[2, ] - Xp[1, ]                       # difference of linear predictors
+est <- sum(d * coef(g_ti)); se <- sqrt(drop(t(d) %*% vcov(g_ti) %*% d))
+round(exp(c(ratio = est, lower = est - 1.96 * se, upper = est + 1.96 * se)), 2)
+```
+
 ## 2. Shrinkage with `select = TRUE`
 
 ```{r select}

@@ -1,6 +1,6 @@
 # Session 06 — Confounding, omitted-variable bias and collinearity
 # Statistical Modelling (BAM), IE University --- Prof. Dae-Jin Lee (daelee@faculty.ie.edu)
-# Same code as 06-confounding.Rmd. Run from r-examples/:  Rscript 06-confounding.R
+# Same code as 06-confounding.Rmd. Run from this folder:  Rscript 06-confounding.R
 
 
 
