@@ -14,7 +14,7 @@ Consider the balanced random-intercept model without covariates, $y_{ij} = \beta
 (b) Show that the grand mean $\bar y = \frac1m\sum_i \bar y_{i\cdot}$ has variance
 $$\Var(\bar y) = \frac{\sigma_b^2+\sigma^2}{mn}\,\bigl[1+(n-1)\,\mathrm{ICC}\bigr].$$
 
-(c) The bracket is called the *design effect*. Using the `sleepstudy` random-intercept estimates ($\hat\sigma_b^2 = 1378.2$, $\hat\sigma^2 = 960.5$, $n=10$, $m=18$), compute it and the "effective sample size" $mn/[1+(n-1)\mathrm{ICC}]$.
+(c) The bracket is called the *design effect*. Using the estimates of `Reaction ~ Days + (1 | Subject)` in `sleepstudy` ($\hat\sigma_b^2 = 1378.2$, $\hat\sigma^2 = 960.5$; Days removes the common trend, so these are variances around the common line; $n=10$, $m=18$), compute it and the "effective sample size" $mn/[1+(n-1)\mathrm{ICC}]$.
 
 ## Exercise 2 — Writing $Z$, $G$ and $V$
 

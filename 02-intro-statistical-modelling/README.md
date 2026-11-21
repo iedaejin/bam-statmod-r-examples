@@ -24,10 +24,10 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`02-nhtemp-two-models.Rmd`](02-nhtemp-two-models.Rmd) · [`.R`](02-nhtemp-two-models.R) | Two models for the New Haven temperatures | Sixty years of temperatures in New Haven; Fitting both models in R; The two fitted models; Residuals: what the systematic part leaves behind; Normality and independence of the model 2 residuals; A predictive check on New Haven |
-| [`02-simulate-from-model.Rmd`](02-simulate-from-model.Rmd) · [`.R`](02-simulate-from-model.R) | Simulating from a fitted model | Simulating from the fitted model in R; Line-up: which panel is the real New Haven series?; Slopes of 1000 simulated series under each model; Simulation: variability stays, uncertainty shrinks |
-| [`02-data-quality.Rmd`](02-data-quality.Rmd) · [`.R`](02-data-quality.R) | Data quality: missingness, selection and measurement error | Measurement error; Selection bias: a thought experiment with New Haven |
-| [`02-reproducible-workflow.Rmd`](02-reproducible-workflow.Rmd) · [`.R`](02-reproducible-workflow.R) | A reproducible workflow in R | A reproducible script |
+| [`02-nhtemp-two-models.Rmd`](02-nhtemp-two-models.Rmd) · [`.R`](02-nhtemp-two-models.R) | Two models for the New Haven temperatures | Sixty years of temperatures in New Haven; Fitting both models in R; Residuals: what the systematic part leaves behind; Explanation vs prediction: a hold-out check (Breiman, 2001) |
+| [`02-simulate-from-model.Rmd`](02-simulate-from-model.Rmd) · [`.R`](02-simulate-from-model.R) | Simulating from a fitted model | A fitted model is a data-generating process; Line-up: which panel is the real New Haven series? |
+| [`02-data-quality.Rmd`](02-data-quality.Rmd) · [`.R`](02-data-quality.R) | Data quality: missingness, selection and measurement error | Worked example 5: measurement error in a covariate |
+| [`02-reproducible-workflow.Rmd`](02-reproducible-workflow.Rmd) · [`.R`](02-reproducible-workflow.R) | A reproducible workflow in R | Reproducible analysis: the minimum standard |
 
 The scripts read the CSV files in [`data/`](data/) with relative paths.
 
@@ -52,6 +52,7 @@ Cited in the slides. Every entry was checked against Crossref (DOI) or Open Libr
 **Original papers** (optional: where the methods come from)
 
 - Box, G. E. P. (1976). Science and Statistics. *Journal of the American Statistical Association* 71(356), 791–799. https://doi.org/10.1080/01621459.1976.10480949
+- Box, G. E. P. (1979). Robustness in the Strategy of Scientific Model Building. *Robustness in Statistics (R. L. Launer & G. N. Wilkinson, Eds.), Academic Press* 201–236. https://doi.org/10.1016/B978-0-12-438150-6.50018-2
 - Breiman, L. (2001). Statistical Modeling: The Two Cultures. *Statistical Science* 16(3), 199–231. https://doi.org/10.1214/ss/1009213726
 - Shmueli, G. (2010). To Explain or to Predict?. *Statistical Science* 25(3), 289–310. https://doi.org/10.1214/10-sts330
 

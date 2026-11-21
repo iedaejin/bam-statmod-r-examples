@@ -23,9 +23,9 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`05-inference.Rmd`](05-inference.Rmd) · [`.R`](05-inference.R) | Inference for linear-model coefficients | Fit in R; Standard errors by hand; $F$ test: do `pop75` and `dpi` add anything?; Minus twice the log-likelihood, and a check in R |
-| [`05-diagnostics-prediction.Rmd`](05-diagnostics-prediction.Rmd) · [`.R`](05-diagnostics-prediction.R) | Diagnostics and prediction | Savings: residual plots; Leverage, studentized residuals and influence together; Diagnostics in R; Cook's distance and what Libya changes; Worked example: a country with `pop15`=35, `pop75`=2, `dpi`=1000, `ddpi`=3 |
-| [`05-least-squares.Rmd`](05-least-squares.Rmd) · [`.R`](05-least-squares.R) | Least squares in matrix form | Normal equations, $H$ and QR in R |
+| [`05-inference.Rmd`](05-inference.Rmd) · [`.R`](05-inference.R) | Inference for linear-model coefficients | Example 2: a real `summary(lm)` (savings); Example 3: nested $F$ test; Least squares is maximum likelihood (stated) |
+| [`05-diagnostics-prediction.Rmd`](05-diagnostics-prediction.Rmd) · [`.R`](05-diagnostics-prediction.R) | Diagnostics and prediction | Example 4: savings, leverage and influence; Example 4: what does Libya change?; Example 5: a new country |
+| [`05-least-squares.Rmd`](05-least-squares.Rmd) · [`.R`](05-least-squares.R) | Least squares in matrix form | — |
 
 Open `05-linear-models-theory.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 
@@ -46,7 +46,7 @@ Cited in the slides. Every entry was checked against Crossref (DOI) or Open Libr
 **Recommended reading**
 
 - Faraway, J. J. (2014). *Linear Models with R*, 2nd ed. Chapman and Hall/CRC. https://doi.org/10.1201/b17144  
-  → Ch. 2 Estimation (pp. 13–31); Ch. 3 Inference (pp. 33–50); Ch. 4 Prediction (pp. 51–58)
+  → Ch. 2 Estimation (pp. 13–31); Ch. 3 Inference (pp. 33–50); Ch. 4 Prediction (pp. 51–58); Ch. 6 Diagnostics (pp. 73–98) — Ch. 6 is also used in Session 7
 - Kutner, M. H., Nachtsheim, C. J., Neter, J. and Li, W. (2005). *Applied Linear Statistical Models*, 5th ed. McGraw-Hill/Irwin. ISBN 0072386886  
   → Ch. 5; Ch. 6
 

@@ -74,5 +74,5 @@ A hospital uses a calibrated logistic model to decide whether a patient receives
 Refit the `birthwt` model with the probit and the cloglog links.
 
 (a) Compare the AICs of the three fits.
-(b) Compute the ratio of logit to probit coefficients. Explain why it is roughly constant and close to 1.6–1.8.
+(b) Compute the ratio of logit to probit coefficients. Explain why it is roughly constant and close to 1.6–1.7.
 (c) What is the largest absolute difference between the fitted probabilities of the logit and probit fits? What does this tell you about the choice of link for these data?

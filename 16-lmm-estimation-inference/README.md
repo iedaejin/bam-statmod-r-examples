@@ -23,9 +23,9 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`16-gls-ml-reml.Rmd`](16-gls-ml-reml.Rmd) · [`.R`](16-gls-ml-reml.R) | GLS, ML and REML by hand | GLS by hand reproduces `lmer`; The criterion by hand equals `lme4`'s; ML and REML likelihoods for $\sigma_b$; A simulation: 6 groups of 4 observations |
-| [`16-blup-shrinkage.Rmd`](16-blup-shrinkage.Rmd) · [`.R`](16-blup-shrinkage.R) | BLUPs and shrinkage | Shrinkage in `sleepstudy`; Unbalanced data: keep only Days 0–1 for six subjects |
-| [`16-inference-diagnostics.Rmd`](16-inference-diagnostics.Rmd) · [`.R`](16-inference-diagnostics.R) | Inference and diagnostics for LMMs | Likelihood ratio test for a fixed effect: ML fits; The mixture by simulation; Random slope for `sleepstudy`; Diagnostics for `(Days | Subject)`; Diagnostics in R |
+| [`16-blup-shrinkage.Rmd`](16-blup-shrinkage.Rmd) · [`.R`](16-blup-shrinkage.R) | BLUPs and shrinkage | — |
+| [`16-gls-ml-reml.Rmd`](16-gls-ml-reml.Rmd) · [`.R`](16-gls-ml-reml.R) | GLS, ML and REML by hand | — |
+| [`16-inference-diagnostics.Rmd`](16-inference-diagnostics.Rmd) · [`.R`](16-inference-diagnostics.R) | Inference and diagnostics for LMMs | — |
 
 Open `16-lmm-estimation-inference.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 

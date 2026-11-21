@@ -23,9 +23,9 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`17-cbpp-glmm.Rmd`](17-cbpp-glmm.Rmd) · [`.R`](17-cbpp-glmm.R) | A binomial GLMM: cbpp | A binomial GLM is overdispersed; Fitting `cbpp`: Laplace; Laplace vs quadrature vs PQL; `cbpp`: which probability? |
-| [`17-marginal-vs-conditional.Rmd`](17-marginal-vs-conditional.Rmd) · [`.R`](17-marginal-vs-conditional.R) | Conditional vs marginal effects in a logistic GLMM | Conditional and marginal curves; Checking the approximation by simulation |
-| [`17-poisson-olre.Rmd`](17-poisson-olre.Rmd) · [`.R`](17-poisson-olre.R) | Poisson GLMM with an observation-level random effect | A Poisson example: `lme4::grouseticks`; Fitting the OLRE model |
+| [`17-cbpp-glmm.Rmd`](17-cbpp-glmm.Rmd) · [`.R`](17-cbpp-glmm.R) | A binomial GLMM: cbpp | — |
+| [`17-marginal-vs-conditional.Rmd`](17-marginal-vs-conditional.Rmd) · [`.R`](17-marginal-vs-conditional.R) | Conditional vs marginal effects in a logistic GLMM | — |
+| [`17-poisson-olre.Rmd`](17-poisson-olre.Rmd) · [`.R`](17-poisson-olre.R) | Poisson GLMM with an observation-level random effect | — |
 
 Open `17-glmm.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 
@@ -44,6 +44,8 @@ Cited in the slides. Every entry was checked against Crossref (DOI) or Open Libr
 
 - Wood, S. N. (2017). *Generalized Additive Models: An Introduction with R*, 2nd ed. Chapman and Hall/CRC. https://doi.org/10.1201/9781315370279  
   → Ch. 3 Generalized linear models (pp. 101–160) — sections on GLMMs
+- Pawitan, Y. (2001). *In All Likelihood: Statistical Modelling and Inference Using Likelihood*. Oxford University Press. https://doi.org/10.1093/oso/9780198507659.001.0001  
+  → Ch. 17 Random and mixed effects models (pp. 435–472)
 
 **Original papers** (optional: where the methods come from)
 

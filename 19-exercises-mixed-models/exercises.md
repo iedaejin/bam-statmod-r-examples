@@ -54,7 +54,7 @@ Three classes with 2, 3 and 1 students; $y_{ij} = \beta_0 + \beta_1x_{ij} + b_{0
 (a) Interpret the fixed effects of `age` and `SexFemale` in mm.
 (b) Give the range of growth rates (mm/year) expected for about 95% of children.
 (c) Explain why centring age changes the intercept SD and the correlation. Which parametrisation is easier to interpret?
-(d) `distance ~ age * Sex + (1 | Subject)` gives `age` 0.784 and `age:SexFemale` −0.305 (se 0.121); the ML LRT against `m_ri` gives $T = 6.22$. Interpret, and give the growth rate of girls.
+(d) `distance ~ age * Sex + (1 | Subject)` gives `age` 0.784 and `age:SexFemale` −0.305 (se 0.121); the LRT against the ML refit `m_ml1` gives $T = 6.22$. Interpret, and give the growth rate of girls.
 
 ## Problem 6 — Reading `glmer` output
 

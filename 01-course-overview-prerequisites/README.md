@@ -23,9 +23,9 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`01-distributions.Rmd`](01-distributions.Rmd) · [`.R`](01-distributions.R) | Probability distributions in R | d, p, q, r in R; Checking $A\bSigma A\T$ by simulation |
-| [`01-matrix-algebra.Rmd`](01-matrix-algebra.Rmd) · [`.R`](01-matrix-algebra.R) | Matrix algebra for linear models | Normal equations in R |
-| [`01-calculus-optimization.Rmd`](01-calculus-optimization.Rmd) · [`.R`](01-calculus-optimization.R) | Derivatives and optimization | Score, information and a numerical check in R |
+| [`01-distributions.Rmd`](01-distributions.Rmd) · [`.R`](01-distributions.R) | Probability distributions in R | Is a Poisson model plausible? Check in R |
+| [`01-matrix-algebra.Rmd`](01-matrix-algebra.Rmd) · [`.R`](01-matrix-algebra.R) | Matrix algebra for linear models | Worked example 3: `mpg` on `wt` and `hp` |
+| [`01-calculus-optimization.Rmd`](01-calculus-optimization.Rmd) · [`.R`](01-calculus-optimization.R) | Derivatives and optimization | Worked example 5 in R: numerical check |
 | [`01-setup.Rmd`](01-setup.Rmd) · [`.R`](01-setup.R) | Setup | Next session and before it |
 | [`01-review.R`](01-review.R) | R script | — |
 

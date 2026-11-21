@@ -50,7 +50,7 @@ Residual standard error: 20.98 on 43 degrees of freedom
 
 ## 4. Diagnostics from plots
 
-For the model of Problem 1 see the three panels in the deck (residuals vs fitted, normal QQ plot, residuals vs leverage; also `08-diagnostics-teengamb.Rmd`). Largest leverages: 0.312 (case 35), 0.302 (42), 0.240 (31), 0.221 (33). Largest studentized residuals: 6.02 (case 24), 2.15 (36). Bonferroni 5% cut-off $t_{41,1-0.05/94}=3.52$. Largest Cook's distances: 0.557 (24), 0.112 (39).
+For the model of Problem 1 see the three panels in the deck (residuals vs fitted, normal QQ plot, residuals vs leverage; also `08-diagnostics-teengamb.Rmd`). Largest leverages: 0.312 (case 35), 0.302 (42), 0.240 (31), 0.221 (33). Largest positive studentized residuals: 6.02 (case 24), 2.14 (36). Bonferroni 5% cut-off $t_{41,1-0.05/94}=3.52$. Largest Cook's distances: 0.557 (24), 0.112 (39).
 
 (a) Which assumptions do the residual-vs-fitted and QQ plots call into question?
 (b) Is case 24 an outlier? Is it influential? Which cases have high leverage ($h_{ii}>2p/n$)?
@@ -62,7 +62,7 @@ For the model of Problem 1 see the three panels in the deck (residuals vs fitted
 |---|---|---|---|---|---|---|
 | M1 | `income` | 2 | 0.37 | 439.7 | 445.3 | 671.6 |
 | M2 | `sex + income` | 3 | 0.48 | 432.0 | 439.4 | 564.1 |
-| M3 | `sex + income + verbal` | 4 | 0.49 | 431.6 | 440.9 | 564.8 |
+| M3 | `sex + income + verbal` | 4 | 0.49 | 431.6 | 440.8 | 564.8 |
 | M4 | `sex + status + income + verbal` | 5 | 0.48 | 433.6 | 444.7 | 579.9 |
 | M5 | `sex * income` | 4 | 0.56 | 425.3 | 434.6 | 482.9 |
 

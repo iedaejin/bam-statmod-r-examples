@@ -12,7 +12,7 @@
 #' 
 #' `cbpp` (package `lme4`): new serological cases of contagious bovine
 #' pleuropneumonia (`incidence`) out of `size` animals, in 15 herds followed over
-#' 4 periods (56 herd-periods; herd 8 has only one period).
+#' 4 periods (56 herd-periods; herd 2 has three, herd 8 only one).
 #' 
 ## ----data---------------------------------------------------------------------
 library(lme4)

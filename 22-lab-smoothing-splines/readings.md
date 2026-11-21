@@ -12,7 +12,7 @@ Chapter and section numbers refer to the editions listed in the syllabus; other 
 |--------|----------|-------|
 | Eilers & Marx (2021), *Practical Smoothing: The Joys of P-splines* | Ch. 2 | Building $B$ and $D_d$, the P-spline normal equations, effective dimension. Compare your `pspline()` with the book's code. |
 | Eilers & Marx (2021) | Ch. 3 | Choosing $\lambda$ by cross-validation, GCV and AIC; what to look for in residuals. |
-| Lab text | `R Labs/bam-statmod-labs/Lab_05_Smoothing_Splines/lab.qmd` | Work through all sections before or during the session. |
+| Lab text | [Lab_05_Smoothing_Splines/lab.qmd](https://github.com/iedaejin/bam-statmod-labs/blob/main/Lab_05_Smoothing_Splines/lab.qmd) | Work through all sections before or during the session. |
 
 ## Optional
 

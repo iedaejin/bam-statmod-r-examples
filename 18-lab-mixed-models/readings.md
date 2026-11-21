@@ -9,7 +9,7 @@
 |------|----------|-------|
 | Wood (2017), *Generalized Additive Models*, 2nd ed. | Ch. 2.5 (linear mixed models in R) | `lme()` and `lmer()` syntax, reading the output, REML vs ML |
 | Wood (2017) | Ch. 3.5 (GLMMs with R) | `glmer()` and `glmmPQL()` |
-| Lab text | `R Labs/bam-statmod-labs/Lab_04_Mixed_Models/lab.qmd` | Work through all six parts |
+| Lab text | [Lab_04_Mixed_Models/lab.qmd](https://github.com/iedaejin/bam-statmod-labs/blob/main/Lab_04_Mixed_Models/lab.qmd) | Work through all six parts |
 
 ## Optional
 

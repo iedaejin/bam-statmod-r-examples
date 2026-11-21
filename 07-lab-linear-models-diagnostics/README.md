@@ -22,8 +22,8 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`07-lab-part1-savings.Rmd`](07-lab-part1-savings.Rmd) · [`.R`](07-lab-part1-savings.R) | Lab 02 walk-through, Part 1: inference and diagnostics | Setup; Part 1.1–1.2: fit, intervals, nested $F$ test; Part 1.3: the four default diagnostic plots; Part 1.4: leverage, outliers, influence; Part 1.5: collinearity |
-| [`07-lab-part2-prostate.Rmd`](07-lab-part2-prostate.Rmd) · [`.R`](07-lab-part2-prostate.R) | Lab 02 walk-through, Part 2: selection and the lasso | Part 2.1: split, then step with AIC and BIC; Part 2.2: lasso with fixed folds; Part 2.3: one honest comparison |
+| [`07-lab-part1-savings.Rmd`](07-lab-part1-savings.Rmd) · [`.R`](07-lab-part1-savings.R) | Lab 02 walk-through, Part 1: inference and diagnostics | Setup; Fit the savings model and test a predictor block; Part 1.3: the four default diagnostic plots; Separate unusual predictors, unusual responses and influence; Part 1.5: collinearity |
+| [`07-lab-part2-prostate.Rmd`](07-lab-part2-prostate.Rmd) · [`.R`](07-lab-part2-prostate.R) | Lab 02 walk-through, Part 2: selection and the lasso | Part 2.1: split, then step with AIC and BIC; Part 2.2: lasso with fixed folds; Evaluate every model on the same untouched test rows |
 
 The scripts read the CSV files in [`data/`](data/) with relative paths.
 
@@ -45,7 +45,7 @@ Cited in the slides. Every entry was checked against Crossref (DOI) or Open Libr
 **Recommended reading**
 
 - Faraway, J. J. (2014). *Linear Models with R*, 2nd ed. Chapman and Hall/CRC. https://doi.org/10.1201/b17144  
-  → Ch. 6 Diagnostics (pp. 73–98); Ch. 7 Problems with the predictors (pp. 99–111)
+  → Ch. 6 Diagnostics (pp. 73–98); Ch. 7 Problems with the predictors (pp. 99–111); Ch. 10 Model selection (pp. 149–160); Ch. 11 Shrinkage methods (pp. 161–181) — Ch. 10–11: revisit
 
 ---
 [← All sessions](../README.md)

@@ -23,9 +23,9 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`25-tensor-anova.Rmd`](25-tensor-anova.Rmd) · [`.R`](25-tensor-anova.R) | Tensor products, ANOVA decompositions and model comparison | Units matter for `s(x, z)`, not for `te(x, z)`; The tensor-product model for ozone; ANOVA decomposition for ozone; Surface and interaction component; Approximate tests with `anova.gam` |
-| [`25-concurvity-selection.Rmd`](25-concurvity-selection.Rmd) · [`.R`](25-concurvity-selection.R) | Concurvity and term selection | Shrinkage selection: `select = TRUE`; A simulation; Same truth, different designs |
-| [`25-diagnostics-visualization.Rmd`](25-diagnostics-visualization.Rmd) · [`.R`](25-diagnostics-visualization.R) | Residual diagnostics, interpretation and visualisation | `gam.check()` on the interaction model; Residuals in time order and against fitted values; Predicted median ozone by temperature and wind; A contrast with its uncertainty; Visualisation tools |
+| [`25-tensor-anova.Rmd`](25-tensor-anova.Rmd) · [`.R`](25-tensor-anova.R) | Tensor products, ANOVA decompositions and model comparison | Tensor products respect different covariate scales; Worked example 3: the tensor-product model for ozone; Worked example 4: is there an interaction?; Use ML and acknowledge uncertainty in smooth comparisons |
+| [`25-concurvity-selection.Rmd`](25-concurvity-selection.Rmd) · [`.R`](25-concurvity-selection.R) | Concurvity and term selection | Selection requires penalizing the smooth null space too; Worked example 7: the same truth under two designs; Worked example 8: concurvity in the ozone model |
+| [`25-diagnostics-visualization.Rmd`](25-diagnostics-visualization.Rmd) · [`.R`](25-diagnostics-visualization.R) | Residual diagnostics, interpretation and visualisation | Residual diagnostics for the interaction model; Residuals in time order and against fitted values |
 
 Open `25-gams-advanced.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 

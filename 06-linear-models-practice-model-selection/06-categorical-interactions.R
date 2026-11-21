@@ -18,9 +18,9 @@ coef(summary(fit_cyl))
 
 
 ## ----relevel------------------------------------------------------------------
-mt$cyl8 <- relevel(mt$cyl, ref = "8")
-coef(lm(mpg ~ wt + cyl8, data = mt))
-all.equal(fitted(fit_cyl), fitted(lm(mpg ~ wt + cyl8, data = mt)))
+mt8 <- transform(mt, cyl = relevel(cyl, ref = "8"))
+coef(lm(mpg ~ wt + cyl, data = mt8))
+all.equal(fitted(fit_cyl), fitted(lm(mpg ~ wt + cyl, data = mt8)))
 
 
 ## ----factor-test--------------------------------------------------------------

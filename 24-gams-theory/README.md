@@ -23,8 +23,8 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`24-penalized-fitting.Rmd`](24-penalized-fitting.Rmd) · [`.R`](24-penalized-fitting.R) | Bases, penalties, identifiability, PIRLS and edf | The smoothing parameter controls the fit; PIRLS by hand reproduces `gam()` |
-| [`24-smoothing-selection.Rmd`](24-smoothing-selection.Rmd) · [`.R`](24-smoothing-selection.R) | Choosing smoothing parameters, k, and inference | $k$ too small: a simulated example; `gam.check()` on the airquality model; The criteria as functions of $\lambda$; Three criteria on the three-smooth model; Posterior draws of `s(Wind)`; Effective df of a `loess` fit: `trace.hat`, not `enp` |
+| [`24-smoothing-selection.Rmd`](24-smoothing-selection.Rmd) · [`.R`](24-smoothing-selection.R) | Choosing smoothing parameters, k, and inference | The criteria as functions of $\lambda$; The basis dimension $k$ and the k-index |
+| [`24-penalized-fitting.Rmd`](24-penalized-fitting.Rmd) · [`.R`](24-penalized-fitting.R) | Bases, penalties, identifiability, PIRLS and edf | — |
 
 Open `24-gams-theory.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 
@@ -46,7 +46,10 @@ Cited in the slides. Every entry was checked against Crossref (DOI) or Open Libr
 
 **Original papers** (optional: where the methods come from)
 
+- Marra, G. and Wood, S. N. (2012). Coverage Properties of Confidence Intervals for Generalized Additive Model Components. *Scandinavian Journal of Statistics* 39(1), 53–74. https://doi.org/10.1111/j.1467-9469.2011.00760.x
+- Nychka, D. (1988). Bayesian Confidence Intervals for Smoothing Splines. *Journal of the American Statistical Association* 83(404), 1134–1143. https://doi.org/10.1080/01621459.1988.10478711
 - Wood, S. N. (2011). Fast Stable Restricted Maximum Likelihood and Marginal Likelihood Estimation of Semiparametric Generalized Linear Models. *Journal of the Royal Statistical Society Series B: Statistical Methodology* 73(1), 3–36. https://doi.org/10.1111/j.1467-9868.2010.00749.x
+- Wood, S. N. (2013). On p-values for smooth components of an extended generalized additive model. *Biometrika* 100(1), 221–228. https://doi.org/10.1093/biomet/ass048
 
 ---
 [← All sessions](../README.md)

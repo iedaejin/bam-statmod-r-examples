@@ -37,7 +37,7 @@ Chapter and section numbers follow the editions in the syllabus.
 
 ## Study pack
 
-- `01-diagnostic-review` (handed out on Blackboard) — 10 ungraded questions (done in class).
+- `01-diagnostic-review` (handed out on Blackboard) — 10 ungraded questions (homework after Session 1; not collected).
 - `exercises.md` — 8 exercises (derivations, hand computation, R).
 - R examples: `01-setup.Rmd`, `01-distributions.Rmd`, `01-matrix-algebra.Rmd`, `01-calculus-optimization.Rmd` (each with a plain `.R` version) and the one-script summary `01-review.R`.
 

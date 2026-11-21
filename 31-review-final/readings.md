@@ -10,12 +10,12 @@ Chapter and section numbers refer to the editions listed in the syllabus; other 
 | Source | Sections | Focus |
 |---|---|---|
 | Wood (2017), *Generalized Additive Models*, 2nd ed. | Ch. 2 (LMMs), Sec. 3.4 (GLMMs), Ch. 4--5 (smoothers, bases, penalties), Ch. 6.1--6.2, 6.6 (smoothing-parameter selection, GAMMs), Ch. 7 (GAMs in practice) | Penalties as random effects; REML for $\lambda$; edf |
-| Pawitan (2001), *In All Likelihood* | Ch. 10 (partial likelihood), Ch. 11 (censored data), Ch. 17 (random effects) | Partial likelihood; BLUP |
+| Pawitan (2001), *In All Likelihood* | Ch. 11 §§11.5–11.7 (censored data, Cox partial likelihood), Ch. 17 (random and mixed effects models) | Partial likelihood; BLUP |
 | Eilers & Marx (2021), *Practical Smoothing* | Ch. 2--3 | P-splines, difference penalties |
 
 ## Practice
 
-- `31-review-practice.Rmd` — reproduces the six problems of the review deck.
+- `31-review-practice.Rmd` (released after the session) — reproduces the six problems of the review deck.
 - Labs 03--08 (`Lab_03_GLMs` … `Lab_08_Survival`): Part II uses the same functions.
 
 ## Optional

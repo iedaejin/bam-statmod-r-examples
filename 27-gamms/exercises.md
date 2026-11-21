@@ -41,7 +41,7 @@ Fit `gamm(height ~ s(age), random = list(Subject = ~1))` and `gamm(height ~ s(ag
 (b) Why is the usual $\chi^2_2$ reference distribution conservative here?
 
 ### Exercise 8 (serial correlation, R)
-For `log(Ozone) ~ s(Solar.R) + s(Wind) + s(Temp)` on the 111 complete airquality days, add `correlation = corAR1(form = ~ day)` in `gamm()` (with `day` the day of the season).
+For `log(Ozone) ~ s(Solar.R) + s(Wind) + s(Temp)` on the 111 complete airquality days, add `correlation = corAR1(form = ~ day)` in `gamm()` (with `day` the day of the season, 1 = 1 May, defined as `1:153` before removing missing values so that gaps count).
 (a) Report $\hat\phi$ and the LR test against independent errors.
 (b) Show with `corMatrix()` that days 4 and 7 have correlation $\phi^3$.
 (c) Do the edf of the smooths change? Interpret.

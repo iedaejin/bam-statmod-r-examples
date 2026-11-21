@@ -12,7 +12,6 @@ Section and page numbers are from Pawitan (2001), *In All Likelihood*, Oxford Un
 | Pawitan (2001) | 11.5 Censored/survival data | 309–314 | Likelihood $\prod p(y_i)^{\delta_i} P(T_i > y_i)^{1-\delta_i}$; the exponential model and the person-time estimate; Kaplan–Meier with a toy table |
 | Pawitan (2001) | 11.6 Survival regression models | 314–316 | Exponential and Weibull regression; accelerated failure time interpretation |
 | Pawitan (2001) | 11.7 Hazard regression and Cox partial likelihood | 316–320 | Hazard relations (11.1)–(11.4); the partial likelihood as a probability of the observed ordering; a toy two-group example |
-| Pawitan (2001) | 10.1–10.3 Nuisance parameters; marginal and conditional likelihood | 273–281 | Why we want a likelihood for $\beta$ free of the baseline hazard $h_0$ |
 
 Note on notation: Pawitan parametrises the exponential by its mean $\theta$; we use the rate $\lambda = 1/\theta$. His $\lambda(t)$ is our $h(t)$.
 
@@ -20,6 +19,7 @@ Note on notation: Pawitan parametrises the exponential by its mean $\theta$; we 
 
 | Text | Sections | Focus |
 |------|----------|-------|
+| Pawitan (2001) | 10.1–10.3 Nuisance parameters; marginal and conditional likelihood (pp. 273–281) | Why we want a likelihood for $\beta$ free of the baseline hazard $h_0$ (background; the partial likelihood itself is in 11.7) |
 | Pawitan (2001) | 11.10 Discrete time model for Poisson processes (pp. 331–335) | The Cox partial likelihood derived from a Poisson model |
 | Collett (2015), *Modelling Survival Data in Medical Research*, 3rd ed., CRC | Ch. 1–4 | A standard applied text: KM, log-rank, Cox model and model checking |
 | Therneau & Grambsch (2000), *Modeling Survival Data: Extending the Cox Model*, Springer | Ch. 6 (testing proportional hazards) | Scaled Schoenfeld residuals and `cox.zph()` by the authors of the `survival` package |
@@ -42,7 +42,7 @@ Note on notation: Pawitan parametrises the exponential by its mean $\theta$; we 
 
 ## Next
 
-**Session 29 — Group-project workshop.** Bring your draft report (see the project brief on Blackboard).
+**Session 29 — Survival in practice and mini-seminar 8.** Bring your laptop with R; read the reading version of the mini-seminar 8 paper and try its Exercise 1.
 
 ## Reading summaries
 

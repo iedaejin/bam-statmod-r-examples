@@ -1,7 +1,7 @@
 # Pawitan (2001), Ch. 10 — Dealing with nuisance parameters
 
 **Session(s):** 28 (also useful for 16, and for 3–5)  ·  **Source:** Pawitan, *In All Likelihood: Statistical Modelling and Inference Using Likelihood*, OUP, Ch. 10, pp. 273–296 (text pp. 273–294, exercises pp. 294–296)
-**Reading time:** ~60 min (~25 min for the introduction and Sections 10.1–10.3)  ·  **Level:** core for the introduction and 10.1–10.3 (Session 28); recommended for 10.6, Example 10.12 (Session 16); optional for the rest
+**Reading time:** ~60 min (~25 min for the introduction and Sections 10.1–10.3)  ·  **Level:** optional background for the introduction and 10.1–10.3 (Session 28); recommended for 10.6, Example 10.12 (Session 16); optional for the rest
 
 ## Why read it
 The Cox model has a regression parameter $\beta$ that we care about and a baseline hazard $h_0(t)$ that we do not: an infinite-dimensional **nuisance parameter**. This chapter is the general theory of how to get a likelihood for the parameter of interest when nuisance parameters are present, and why the obvious answer (the profile likelihood) can mislead. Note that the Cox partial likelihood itself is **not** in this chapter: it is in Pawitan 11.7, and 11.10 derives it as a profile likelihood (see the Ch. 11 summary). Profile likelihood was introduced in Pawitan 3.4 (Session 3). The same ideas give REML in Session 16.

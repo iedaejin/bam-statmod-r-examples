@@ -23,9 +23,9 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`21-bsplines-psplines.Rmd`](21-bsplines-psplines.Rmd) · [`.R`](21-bsplines-psplines.R) | B-splines and P-splines from scratch | Building a B-spline basis in R; A P-spline in a few lines; Check against `mgcv` |
-| [`21-regression-splines.Rmd`](21-regression-splines.Rmd) · [`.R`](21-regression-splines.R) | Regression splines: truncated powers, bs() and ns() | — |
-| [`21-smoothing-splines.Rmd`](21-smoothing-splines.Rmd) · [`.R`](21-smoothing-splines.R) | Smoothing splines and penalized truncated power splines | — |
+| [`21-regression-splines.Rmd`](21-regression-splines.Rmd) · [`.R`](21-regression-splines.R) | Regression splines: truncated powers, bs() and ns() | Worked example 2 (R): how many knots? |
+| [`21-smoothing-splines.Rmd`](21-smoothing-splines.Rmd) · [`.R`](21-smoothing-splines.R) | Smoothing splines and penalized truncated power splines | Smoothing splines on `mcycle` |
+| [`21-bsplines-psplines.Rmd`](21-bsplines-psplines.Rmd) · [`.R`](21-bsplines-psplines.R) | B-splines and P-splines from scratch | Worked example 5 (R): P-spline on `mcycle`; Worked example 6 (R): hand-coded P-spline against `mgcv` |
 
 Open `21-splines.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 
@@ -53,6 +53,7 @@ Cited in the slides. Every entry was checked against Crossref (DOI) or Open Libr
 
 - Craven, P. and Wahba, G. (1978). Smoothing noisy data with spline functions: Estimating the correct degree of smoothing by the method of generalized cross-validation. *Numerische Mathematik* 31(4), 377–403. https://doi.org/10.1007/bf01404567
 - Eilers, P. H. C. and Marx, B. D. (1996). Flexible smoothing with B-splines and penalties. *Statistical Science* 11(2), 89–121. https://doi.org/10.1214/ss/1038425655
+- Reinsch, C. H. (1967). Smoothing by spline functions. *Numerische Mathematik* 10(3), 177–183. https://doi.org/10.1007/bf02162161
 
 ---
 [← All sessions](../README.md)

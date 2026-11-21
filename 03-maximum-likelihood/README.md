@@ -23,9 +23,9 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`03-likelihood-basics.Rmd`](03-likelihood-basics.Rmd) · [`.R`](03-likelihood-basics.R) | Likelihood, score and information | Binomial: 8 successes in 10 trials; Normal MLE for New Haven temperatures; Observed and expected information as functions of $\theta$; More data, sharper peak, smaller standard error |
-| [`03-wald-score-lr.Rmd`](03-wald-score-lr.Rmd) · [`.R`](03-wald-score-lr.R) | Wald, score and likelihood-ratio tests and intervals | The geometry of the three tests; The three tests in R; Computing a likelihood interval; aircondit: a skewed log-likelihood; Profile likelihood: the ridge of the surface |
-| [`03-numerical-optimization.Rmd`](03-numerical-optimization.Rmd) · [`.R`](03-numerical-optimization.R) | Numerical maximum likelihood | Newton–Raphson by hand; The same fit with `optim()`; Several maxima: Cauchy location; Non-identifiability: a flat ridge |
+| [`03-likelihood-basics.Rmd`](03-likelihood-basics.Rmd) · [`.R`](03-likelihood-basics.R) | Likelihood, score and information | Worked example 1: 8 successes in 10 trials; Worked example 5: normal MLE for New Haven temperatures |
+| [`03-wald-score-lr.Rmd`](03-wald-score-lr.Rmd) · [`.R`](03-wald-score-lr.R) | Wald, score and likelihood-ratio tests and intervals | The geometry of the three tests |
+| [`03-numerical-optimization.Rmd`](03-numerical-optimization.Rmd) · [`.R`](03-numerical-optimization.R) | Numerical maximum likelihood | Worked example 6: gamma model for aircondit, LR test of $\alpha=1$; Several maxima: Cauchy location |
 
 Open `03-maximum-likelihood.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 

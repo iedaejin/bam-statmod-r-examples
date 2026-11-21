@@ -2,7 +2,7 @@
 
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-These tasks extend the lab. They are not graded; solutions are discussed in Session 19.
+These tasks extend the lab. They are not graded; key numbers for checking are given in the hints below.
 
 ## Task 1 — Use the real baseline
 

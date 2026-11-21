@@ -71,8 +71,8 @@ If you missed a class, the session guide, the slides on Blackboard and the scrip
 | 26 | [Computer Lab — GAMs with `mgcv`](26-lab-gams/) | 2 R examples | [Lab 06](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_06_GAMs) |
 | 27 | [Generalized Additive Mixed Models](27-gamms/) | 3 R examples | [Lab 07](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_07_GAMMs) |
 | 28 | [Censored and Survival Data](28-survival/) | 4 R examples | [Lab 08](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_08_Survival) |
-| 29 | [Group-Project Workshop](29-group-project-workshop/) | 1 R example |  |
-| 30 | [Group-Project Presentations](30-group-project-presentations/) | — |  |
+| 29 | [Survival in Practice](29-survival-practice-mini-seminar/) | 1 R example |  |
+| 30 | [Mini-Seminar Exercises](30-mini-seminar-exercises/) | — |  |
 | 31 | [Final Exam Review](31-review-final/) | scripts after class |  |
 | 32 | [Final Exam](32-final-exam/) | exam |  |
 
