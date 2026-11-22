@@ -3,6 +3,14 @@
 **Topic:** Fitting GLMs: IRLS, likelihood inference, deviance, residuals, overdispersion
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 9, 10.5 | — | — |
+
 ## Required
 
 | Text | Sections | Focus |

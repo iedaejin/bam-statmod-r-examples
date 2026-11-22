@@ -3,6 +3,14 @@
 **Topic:** Mixed models in R: `lmer()`, `lme()`, `glmer()`
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| — | 12.5–12.8, 13.8, 13.11 | Mini-seminars 1–2. |
+
 ## Required
 
 | Text | Sections | Focus |

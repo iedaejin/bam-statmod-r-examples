@@ -3,6 +3,14 @@
 **Topic:** Mixed-model exercises: choosing fixed and random effects, comparing structures, variance components, predictions, diagnostics
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| — | Ch. 11–13 | Exercises of Chapters 11–13; mini-seminar 3. |
+
 ## Required (revise before class)
 
 | Source | Sections | Focus |

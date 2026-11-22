@@ -3,6 +3,14 @@
 **Topic:** Maximum likelihood estimation
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 3, 4.1–4.2, 4.5 | — | 3.7 previews censoring (Session 28). |
+
 ## Required
 
 | Text | Chapter | Focus |

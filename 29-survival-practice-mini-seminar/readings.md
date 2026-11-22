@@ -3,6 +3,14 @@
 **Topic:** Survival in practice; mini-seminar 8 (Cox partial likelihood)
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| — | 20.7–20.9 | Mini-seminar 8. |
+
 ## Required
 
 | Text | Sections | Focus |

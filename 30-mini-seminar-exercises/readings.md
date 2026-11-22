@@ -3,6 +3,14 @@
 **Topic:** Mini-seminar exercises; the course in eight results
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| — | — | The final papers of the mini-seminars of your section. |
+
 ## Required
 
 | Text | Sections | Focus |

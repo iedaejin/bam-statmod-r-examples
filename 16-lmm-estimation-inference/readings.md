@@ -3,6 +3,14 @@
 **Topic:** Estimation and inference for LMMs: GLS, ML and REML, BLUPs, tests, diagnostics
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 12 | — | — |
+
 ## Required
 
 | Text | Sections | Focus |

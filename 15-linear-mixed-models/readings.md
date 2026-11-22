@@ -3,6 +3,14 @@
 **Topic:** Linear mixed models: grouped data, fixed vs random effects, random intercepts and slopes, variance components
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 11 | — | — |
+
 ## Required
 
 | Text | Sections | Focus |

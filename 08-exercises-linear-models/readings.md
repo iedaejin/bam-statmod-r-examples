@@ -3,6 +3,14 @@
 **Topic:** Linear-model exercises — formulation, interpretation, tests and intervals, diagnostics, explanation vs prediction
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| — | Ch. 5–7 | Exercises of Chapters 5–7. |
+
 ## Before the session
 
 | Text | Chapters | Focus |

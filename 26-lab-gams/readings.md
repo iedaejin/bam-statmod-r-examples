@@ -2,6 +2,14 @@
 
 **Course:** Statistical Modelling (BAM), Spring 2027 · Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| — | 17.8, 18.5–18.7 | Mini-seminars 6–7. |
+
 ## Required
 
 | Source | Sections | Focus |

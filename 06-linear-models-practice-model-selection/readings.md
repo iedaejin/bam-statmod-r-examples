@@ -5,6 +5,14 @@
 
 Chapter and section numbers refer to Faraway (2014), 2nd ed.; other editions may number sections differently.
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 7 | — | — |
+
 ## Required
 
 | Text | Chapter | Focus |

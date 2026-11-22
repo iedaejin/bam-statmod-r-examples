@@ -3,6 +3,14 @@
 **Topic:** Computer lab — maximum likelihood estimation in R (Lab 01)
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| 4.3–4.4, 4.6 | 3.4, 4.1–4.2 | Section 4.7 (EM) is optional. |
+
 ## Required
 
 | Text | Chapter | Focus |

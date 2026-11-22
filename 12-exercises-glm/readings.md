@@ -3,6 +3,14 @@
 **Topic:** GLM exercises
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| — | Ch. 8–10 | Exercises of Chapters 8–10; Section 10.6 (excess zeros) goes beyond the session. |
+
 ## Required
 
 | Text | Sections | Focus |

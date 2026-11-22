@@ -6,6 +6,14 @@
 
 Chapter and section numbers refer to the editions listed in the syllabus; other editions may number sections differently.
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 14 | — | — |
+
 ## Required
 
 | Source | Sections | Focus |

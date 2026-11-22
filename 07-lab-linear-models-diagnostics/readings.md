@@ -3,6 +3,14 @@
 **Topic:** Lab 02 — linear models, diagnostics and selection in R
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| 6.5–6.6 | 6.1–6.4, 7.6–7.7 | — |
+
 ## Before the lab
 
 | Text | Chapter | Focus |

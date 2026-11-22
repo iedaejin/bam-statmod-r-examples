@@ -5,6 +5,14 @@
 
 Chapter and section numbers refer to the editions below; other editions may number sections differently.
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 5, 6.1–6.4, 6.7 | — | — |
+
 ## Required
 
 | Text | Chapters | Focus |

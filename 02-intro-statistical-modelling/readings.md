@@ -5,6 +5,14 @@
 
 Section and page numbers refer to Pawitan (2001), *In All Likelihood: Statistical Modelling and Inference Using Likelihood*, Oxford University Press.
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 2 | — | — |
+
 ## Required
 
 | Source | Sections | Pages | Focus |

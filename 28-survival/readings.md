@@ -5,6 +5,14 @@
 
 Section and page numbers are from Pawitan (2001), *In All Likelihood*, Oxford University Press; other printings may differ slightly.
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 20 | 3.7 | — |
+
 ## Required
 
 | Text | Sections | Pages | Focus |

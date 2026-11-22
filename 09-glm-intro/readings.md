@@ -3,6 +3,14 @@
 **Topic:** Introduction to generalized linear models
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| Ch. 8, 10.1, 10.3–10.4 | — | — |
+
 ## Required
 
 | Text | Sections | Focus |

@@ -3,6 +3,14 @@
 **Topic:** Computer lab — GLMs in R (Lab 03)
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
+## Class notes
+
+Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+
+| Read for this session | Revisit | Note |
+|---|---|---|
+| 10.2 | 10.1, 10.3–10.5 | — |
+
 ## Required
 
 | Text | Sections | Focus |
