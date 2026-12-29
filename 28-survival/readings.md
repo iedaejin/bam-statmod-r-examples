@@ -7,13 +7,15 @@ Section and page numbers are from Pawitan (2001), *In All Likelihood*, Oxford Un
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| Ch. 20 | 3.7 | — |
+| Ch. 20 introduction and summary | §3.7 | §20.3–20.7 and three exercises. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Sections | Pages | Focus |
 |------|----------|-------|-------|

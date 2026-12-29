@@ -4,13 +4,15 @@
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| — | 17.8, 18.5–18.7 | Mini-seminars 6–7. |
+| Summaries of Ch. 17–18 | §17.2, §18.5 | Lab and mini-seminars 6–7. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Source | Sections | Focus |
 |---|---|---|

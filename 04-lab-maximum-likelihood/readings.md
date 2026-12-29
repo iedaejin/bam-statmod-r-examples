@@ -5,13 +5,15 @@
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| 4.3–4.4, 4.6 | 3.4, 4.1–4.2 | Section 4.7 (EM) is optional. |
+| Ch. 4 summary | §3.4, §4.1–4.2 | Lab: §4.3–4.4, §4.6. §4.7 is optional. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Chapter | Focus |
 |------|---------|-------|

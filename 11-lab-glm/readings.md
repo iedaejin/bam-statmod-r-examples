@@ -5,13 +5,15 @@
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| 10.2 | 10.1, 10.3–10.5 | — |
+| Ch. 10 summary | §10.1, §10.4–10.5 | Lab: binomial and Poisson sections of Ch. 10. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Sections | Focus |
 |------|----------|-------|
@@ -37,7 +39,7 @@ Section numbers of the class notes (PDF on Blackboard), the complete reference f
 
 ## Next
 
-**Session 12 — GLM exercises:** distribution and link choice, likelihoods, interpretation, deviance tests from output, diagnostics, an applied problem.
+**Session 12 — GLMs in practice:** practical case 02 (Challenger O-rings; upload the `.Rmd` and HTML before the session), then short exercises on distribution and link choice, odds ratios and rate ratios.
 
 ## Reading summaries
 

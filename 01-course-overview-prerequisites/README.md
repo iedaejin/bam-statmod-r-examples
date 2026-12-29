@@ -26,7 +26,7 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 | [`01-distributions.Rmd`](01-distributions.Rmd) · [`.R`](01-distributions.R) | Probability distributions in R | Is a Poisson model plausible? Check in R |
 | [`01-matrix-algebra.Rmd`](01-matrix-algebra.Rmd) · [`.R`](01-matrix-algebra.R) | Matrix algebra for linear models | Worked example 3: `mpg` on `wt` and `hp` |
 | [`01-calculus-optimization.Rmd`](01-calculus-optimization.Rmd) · [`.R`](01-calculus-optimization.R) | Derivatives and optimization | Worked example 5 in R: numerical check |
-| [`01-setup.Rmd`](01-setup.Rmd) · [`.R`](01-setup.R) | Setup | Next session and before it |
+| [`01-setup.Rmd`](01-setup.Rmd) · [`.R`](01-setup.R) | Setup | What comes next |
 | [`01-review.R`](01-review.R) | R script | — |
 
 Open `01-course-overview-prerequisites.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.

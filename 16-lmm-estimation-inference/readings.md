@@ -5,13 +5,15 @@
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| Ch. 12 | — | — |
+| Ch. 12 introduction and summary | — | §12.3–12.4 and three exercises. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Sections | Focus |
 |------|----------|-------|
@@ -41,7 +43,7 @@ Section numbers of the class notes (PDF on Blackboard), the complete reference f
 
 ## Next
 
-**Session 17 — GLMMs.** Read Wood Ch. 3.
+**Session 17 — GLMMs.** Before class: introduction and summary of Chapter 13.
 
 ## Reading summaries
 

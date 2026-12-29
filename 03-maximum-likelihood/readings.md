@@ -5,13 +5,15 @@
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| Ch. 3, 4.1–4.2, 4.5 | — | 3.7 previews censoring (Session 28). |
+| Ch. 3 introduction and summary | — | §3.2–3.5 and three exercises. §3.7 waits until Session 28. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Chapter | Focus |
 |------|---------|-------|

@@ -7,13 +7,15 @@ Section and page numbers refer to Pawitan (2001), *In All Likelihood: Statistica
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| Ch. 2 | — | — |
+| Ch. 2 introduction and summary | — | §2.2–2.4 and three exercises. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Source | Sections | Pages | Focus |
 |--------|----------|-------|-------|
@@ -52,4 +54,4 @@ Study guides to the chapters above. They send you to the book; they do not repla
 
 - Work through `02-nhtemp-two-models.Rmd` and `02-simulate-from-model.Rmd`.
 - Complete Lab 00 and upload the `.txt` from `tutorial.Rmd` to Blackboard.
-- Read Pawitan (2001) Ch. 2 (Elements of likelihood inference) for Session 3, maximum likelihood.
+- Before Session 3: introduction and summary of Chapter 3 of the class notes. Pawitan Ch. 2 is optional.

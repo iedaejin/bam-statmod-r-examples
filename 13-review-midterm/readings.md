@@ -7,13 +7,15 @@ Chapter and section numbers refer to the editions listed in the syllabus; other 
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| — | — | Summaries and exercises of Chapters 1–10. |
+| Summaries of Ch. 1–10 | — | Exercises of Ch. 1–10. |
 
-## Required (revision, not new reading)
+## Going further (optional)
+
+Revision uses the class-notes summaries. The books below are for going further.
+
 
 | Source | Sections | Focus |
 |---|---|---|
@@ -23,7 +25,8 @@ Section numbers of the class notes (PDF on Blackboard), the complete reference f
 
 ## Practice
 
-- `13-practice-problems` (handed out on Blackboard) — a full mock midterm (5 problems, 100 points, 2 hours). Do it under exam conditions.
+- `13-practice-problems` (handed out on Blackboard) and `../mock-midterm/mock-midterm-2027.pdf` — mock midterm A (5 problems, 100 points, 2 hours). Do it under exam conditions.
+- `13-practice-problems-mixed.md` and `../mock-midterm/mock-midterm-2027-mixed.pdf` — mock midterm B: complete booklet with cover grid, justified MCQ, tables, plots and open-ended questions. A spare Part A grid is `../mock-midterm/mock-midterm-2027-mixed-bubble.pdf`.
 - The exercise sessions: `08-exercises-linear-models/exercises.md` and `12-exercises-glm/exercises.md`.
 - Further practice problems are distributed in class.
 
@@ -34,7 +37,7 @@ Section numbers of the class notes (PDF on Blackboard), the complete reference f
 
 ## What to focus on
 
-1. Write $\ell(\theta)$, $S(\theta)$, $I(\theta)$ and $\mathcal{I}(\theta)$ quickly and correctly for a one-parameter model.
-2. Know the three tests by heart and when they agree.
-3. Read `summary(lm)` and `summary(glm)` output line by line, including interactions and offsets.
-4. Put any density in exponential-family form and derive $\mu$, $V(\mu)$, the canonical link and the IRLS weights.
+1. Interpret a fitted likelihood: estimate, interval, and the three tests, including when they disagree.
+2. Read `summary(lm)` and `summary(glm)` output line by line, including interactions, confounding and offsets.
+3. Justify a model choice with a nested test, AIC/BIC and a diagnostic plot.
+4. Turn a coefficient into an odds ratio, a rate ratio or a predicted mean, and say what the number does not mean.

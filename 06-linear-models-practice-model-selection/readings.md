@@ -7,13 +7,15 @@ Chapter and section numbers refer to Faraway (2014), 2nd ed.; other editions may
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| Ch. 7 | — | — |
+| Ch. 7 introduction and summary | — | §7.1–7.6 and three exercises. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Chapter | Focus |
 |------|---------|-------|

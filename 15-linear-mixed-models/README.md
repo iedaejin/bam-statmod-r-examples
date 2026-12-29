@@ -24,8 +24,8 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`15-pooling.Rmd`](15-pooling.Rmd) · [`.R`](15-pooling.R) | Complete, no and partial pooling (sleepstudy) | — |
-| [`15-random-intercept-slope.Rmd`](15-random-intercept-slope.Rmd) · [`.R`](15-random-intercept-slope.R) | Random intercepts, random slopes and the implied covariance | — |
+| [`15-pooling.Rmd`](15-pooling.Rmd) · [`.R`](15-pooling.R) | Complete, no and partial pooling (sleepstudy) | Partial pooling for six subjects |
+| [`15-random-intercept-slope.Rmd`](15-random-intercept-slope.Rmd) · [`.R`](15-random-intercept-slope.R) | Random intercepts, random slopes and the implied covariance | Worked example 3: `sleepstudy`, two models |
 
 Open `15-linear-mixed-models.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 

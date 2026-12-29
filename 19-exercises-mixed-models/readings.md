@@ -1,17 +1,16 @@
 # Session 19 — Readings
 
-**Topic:** Mixed-model exercises: choosing fixed and random effects, comparing structures, variance components, predictions, diagnostics
+**Topic:** Mixed models in practice: practical case 03, mini-seminar 3 and a warm-up on fixed versus random effects
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| — | Ch. 11–13 | Exercises of Chapters 11–13; mini-seminar 3. |
+| Summaries of Ch. 11–13 | — | Practical case 03 and mini-seminar 3. |
 
-## Required (revise before class)
+## Revise before class
 
 | Source | Sections | Focus |
 |------|----------|-------|
@@ -24,7 +23,7 @@ Section numbers of the class notes (PDF on Blackboard), the complete reference f
 | Text | Sections | Why |
 |------|----------|-----|
 | Faraway (2016), *Extending the Linear Model with R*, 2nd ed. | Exercises of Ch. 10, 11 and 13 | More applied problems with printed output |
-| Pinheiro and Bates (2000), *Mixed-Effects Models in S and S-PLUS* | Ch. 1 (the `Orthodont` and `Rail` examples) | Original analyses of the data used today |
+| Diggle, Heagerty, Liang and Zeger (2002), *Analysis of Longitudinal Data*, 2nd ed. | The Sitka spruce examples | Original analyses of the data in Problems 3–5 and 7 |
 
 ## What to focus on
 
@@ -36,7 +35,7 @@ Section numbers of the class notes (PDF on Blackboard), the complete reference f
 
 ## Study pack
 
-- `exercises.md` — the problems of the session
+- `exercises.md` — Problem 1 in class; Problems 2–7 for practice
 - R checks: `19-exercise-checks.Rmd`
 
 ## Next

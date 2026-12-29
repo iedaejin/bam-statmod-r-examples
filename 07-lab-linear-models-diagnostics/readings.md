@@ -5,13 +5,14 @@
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| 6.5–6.6 | 6.1–6.4, 7.6–7.7 | — |
+| Ch. 6 summary | §6.2–6.4 | Lab: diagnostics sections of Ch. 6. |
 
-## Before the lab
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
 
 | Text | Chapter | Focus |
 |------|---------|-------|

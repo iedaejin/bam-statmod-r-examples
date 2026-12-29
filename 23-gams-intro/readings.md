@@ -4,13 +4,15 @@
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| Ch. 16 | — | — |
+| Ch. 16 introduction and summary | — | §16.2–16.3 and three exercises. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Source | Sections | Focus |
 |---|---|---|

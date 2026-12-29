@@ -2,9 +2,9 @@
 
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
-Work in groups of three at the board. No software is needed during the session. Notation: groups $i$, observations $j$; $y = X\beta + Zb + \varepsilon$, $b\sim N(0,G)$, $V = ZGZ^\top + \sigma^2 I$; ICC $=\sigma_b^2/(\sigma_b^2+\sigma^2)$; random-intercept shrinkage $k_i = n_i\sigma_b^2/(n_i\sigma_b^2+\sigma^2)$.
+Problem 1 is done in class, in groups of three at the board, with no software. Problems 2–7 are for practice after class; the R checks reproduce every number. Notation: groups $i$, observations $j$; $y = X\beta + Zb + \varepsilon$, $b\sim N(0,G)$, $V = ZGZ^\top + \sigma^2 I$; ICC $=\sigma_b^2/(\sigma_b^2+\sigma^2)$; random-intercept shrinkage $k_i = n_i\sigma_b^2/(n_i\sigma_b^2+\sigma^2)$.
 
-Data for Problems 3–5 and 7: `nlme::Orthodont` — distance (mm) from the pituitary to the pterygomaxillary fissure, measured on X-rays of 27 children (16 boys, 11 girls) at ages 8, 10, 12 and 14. Data for Problem 6: `MASS::bacteria` — 220 tests for *H. influenzae* in 50 children with otitis media, weeks 0–11, treatment placebo / drug / drug+ (drug with compliance encouragement).
+Data for Problems 3–5 and 7: `MASS::Sitka` — growth of 79 Sitka spruce trees, 54 grown in ozone-enriched chambers and 25 controls, each measured 5 times in 1988 (days 152, 174, 201, 227 and 258 of the year). The response `size` is $\log(\text{height}\times\text{diameter}^2)$, a log volume index. We use `month = Time / 30` (months since 1 January; the data cover months 5.1 to 8.6) and the factor `treat` (control, ozone). Data for Problem 6: `MASS::bacteria` — 220 tests for *H. influenzae* in 50 children with otitis media, weeks 0–11, treatment placebo / drug / drug+ (drug with compliance encouragement).
 
 ## Problem 1 — Fixed or random?
 
@@ -27,34 +27,34 @@ Three classes with 2, 3 and 1 students; $y_{ij} = \beta_0 + \beta_1x_{ij} + b_{0
 
 ## Problem 3 — ICC and BLUP by hand
 
-`lmer(distance ~ age + Sex + (1 | Subject))` (REML) gives $\hat\sigma_b^2 = 3.267$, $\hat\sigma^2 = 2.049$, $\hat\beta = (17.70671,\ 0.66019,\ -2.32102)$ for (intercept, age, SexFemale).
+`lmer(size ~ month + treat + (1 | tree))` (REML) gives $\hat\sigma_b^2 = 0.3696$, $\hat\sigma^2 = 0.0392$, $\hat\beta = (2.41758,\ 0.38056,\ -0.21116)$ for (intercept, month, treatozone).
 
 (a) Compute and interpret the ICC.
-(b) Compute the shrinkage factor ($n_i = 4$).
-(c) Boy M10 has mean distance 29.5 mm over his four visits. Compute his raw deviation $\bar y_{i\cdot} - \bar x_{i\cdot}^\top\hat\beta$ and his BLUP.
+(b) Compute the shrinkage factor ($n_i = 5$). What would it be if each tree had been measured only twice?
+(c) Control tree 64 has mean size 3.040 over its five measurements (mean month $1012/150 = 6.747$). Compute its raw deviation $\bar y_{i\cdot} - \bar x_{i\cdot}^\top\hat\beta$ and its BLUP.
 
 ## Problem 4 — Comparing structures
 
 | Model | Fit | npar | logLik | AIC |
 |---|---|---|---|---|
-| `m_ri`: `distance ~ age + Sex + (1 | Subject)` | REML | 5 | −218.76 | 447.51 |
-| `m_rs`: `distance ~ age + Sex + (age | Subject)` | REML | 7 | −217.62 | 449.23 |
-| `m_ml1`: `distance ~ age + Sex + (1 | Subject)` | ML | 5 | −217.43 | 444.86 |
-| `m_ml0`: `distance ~ age + (1 | Subject)` | ML | 4 | −221.69 | 451.39 |
+| `m_ri`: `size ~ month + treat + (1 | tree)` | REML | 5 | −78.97 | 167.94 |
+| `m_rs`: `size ~ month + treat + (month | tree)` | REML | 7 | −59.11 | 132.22 |
+| `m_ml1`: `size ~ month + treat + (1 | tree)` | ML | 5 | −72.30 | 154.60 |
+| `m_ml0`: `size ~ month + (1 | tree)` | ML | 4 | −73.32 | 154.65 |
 
-(a) Test the random slope. Give $T$, the reference distribution and an approximate p-value ($P(\chi^2_1 > 2.28) = 0.131$, $P(\chi^2_2 > 2.28) = 0.320$). Why may REML fits be used?
-(b) Test the effect of `Sex` ($P(\chi^2_1 > 8.53) = 0.0035$). Which fits do you use, and why?
-(c) A student compares the two REML fits with and without `Sex` and gets $T = 9.49$. What is wrong?
+(a) Test the random slope. Give $T$, the reference distribution and an approximate p-value ($P(\chi^2_1 > 39.72) = 2.9\times10^{-10}$, $P(\chi^2_2 > 39.72) = 2.4\times10^{-9}$). Why may REML fits be used?
+(b) Test the effect of `treat` ($P(\chi^2_1 > 2.04) = 0.153$). Which fits do you use, and why?
+(c) A student compares the two REML fits with and without `treat` and gets $T = 0.04$. What is wrong?
 (d) Which random-effects structure does AIC prefer?
 
 ## Problem 5 — Reading `lmer` output
 
-`lmer(distance ~ age + Sex + (age | Subject))`: $\hat\sigma_{b0} = 2.797$, $\hat\sigma_{b1} = 0.2264$, $\hat\rho = -0.77$, $\hat\sigma = 1.310$; fixed effects 17.635 (se 0.886), age 0.660 (0.071), SexFemale −2.145 (0.757). With `I(age - 11)` instead of `age`: intercept SD 1.832, slope SD 0.226, correlation 0.19, same log-likelihood.
+`lmer(size ~ month + treat + (month | tree))`: $\hat\sigma_{b0} = 0.826$, $\hat\sigma_{b1} = 0.0811$, $\hat\rho = -0.67$, $\hat\sigma = 0.163$; fixed effects 2.421 (se 0.145), month 0.381 (0.011), treatozone −0.216 (0.149). With `I(month - 7)` instead of `month`: intercept SD 0.610, slope SD 0.0811, correlation 0.02, same log-likelihood.
 
-(a) Interpret the fixed effects of `age` and `SexFemale` in mm.
-(b) Give the range of growth rates (mm/year) expected for about 95% of children.
-(c) Explain why centring age changes the intercept SD and the correlation. Which parametrisation is easier to interpret?
-(d) `distance ~ age * Sex + (1 | Subject)` gives `age` 0.784 and `age:SexFemale` −0.305 (se 0.121); the LRT against the ML refit `m_ml1` gives $T = 6.22$. Interpret, and give the growth rate of girls.
+(a) Interpret the fixed effects of `month` and `treatozone`. Since `size` is on the log scale, give each as a percentage change in the volume index.
+(b) Give the range of growth rates (per month, on the log scale) expected for about 95% of trees.
+(c) Explain why centring `month` changes the intercept SD and the correlation. Which parametrisation is easier to interpret?
+(d) `size ~ month * treat + (month | tree)` (ML) gives `month` 0.424 and `month:treatozone` −0.064 (se 0.023); the LRT against the ML refit of `m_rs` gives $T = 7.49$. Interpret, and give the growth rate of the ozone trees.
 
 ## Problem 6 — Reading `glmer` output
 
@@ -66,8 +66,8 @@ Three classes with 2, 3 and 1 students; $y_{ij} = \beta_0 + \beta_1x_{ij} + b_{0
 
 ## Problem 7 — Diagnostics
 
-The deck shows, for `m_ri`: (a) standardised conditional residuals vs fitted values, coloured by sex; (b) a normal QQ plot of these residuals; (c) a normal QQ plot of the 27 predicted intercepts.
+For `m_ri`, draw: (a) standardised conditional residuals against fitted values, coloured by treatment; (b) a normal QQ plot of these residuals; (c) a normal QQ plot of the 79 predicted intercepts. (R checks, Problem 7.)
 
 (a) What does each panel check, and at which level of the model?
-(b) Two boys (M09 and M13) give the most extreme residuals. What would you do?
-(c) The residual SD is 1.50 mm for boys and 0.83 mm for girls. Which assumption fails, and how could the model be extended?
+(b) The most extreme residual (4.4) belongs to ozone tree 15 at day 152. Its sizes are 4.60, 4.08, 4.17, 4.35 and 4.59 on the five days. What would you do?
+(c) By measurement day, the mean residual is −0.11, 0.04, 0.09, 0.11, −0.12 and the residual SD is 0.21, 0.11, 0.10, 0.13, 0.16. By treatment, the residual SDs are 0.180 (control) and 0.177 (ozone). Which assumptions fail, and how could the model be extended?

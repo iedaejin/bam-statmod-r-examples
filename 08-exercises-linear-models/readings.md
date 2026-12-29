@@ -5,13 +5,14 @@
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| — | Ch. 5–7 | Exercises of Chapters 5–7. |
+| Summaries of Ch. 5–7 | — | Exercises of Ch. 5–7. |
 
-## Before the session
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
 
 | Text | Chapters | Focus |
 |------|----------|-------|
@@ -51,4 +52,4 @@ Study guides to the chapters above. They send you to the book; they do not repla
 
 ## Next
 
-**Session 9 — Introduction to GLMs.** Read Wood (2017) Ch. 3; Pawitan (2001) Ch. 4 and 6.
+**Session 9 — Introduction to GLMs.** Before class: introduction and summary of Chapter 8.

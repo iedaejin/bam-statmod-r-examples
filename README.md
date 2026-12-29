@@ -31,6 +31,7 @@ If you missed a class, the session guide, the slides on Blackboard and the scrip
 
 | Problem set | Block |
 |---|---|
+| [PS0-rmd-workflow](problem-sets/PS0-rmd-workflow.pdf) | Practice, Sessions 1–2 |
 | [PS1-likelihood](problem-sets/PS1-likelihood.pdf) | Sessions 1–4 |
 | [PS2-linear-models](problem-sets/PS2-linear-models.pdf) | Sessions 5–8 |
 | [PS3-glm](problem-sets/PS3-glm.pdf) | Sessions 9–12 |
@@ -54,14 +55,14 @@ If you missed a class, the session guide, the slides on Blackboard and the scrip
 | 9 | [Introduction to Generalized Linear Models](09-glm-intro/) | 4 R examples | [Lab 03](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_03_GLMs) |
 | 10 | [Fitting Generalized Linear Models](10-glm-fitting/) | 4 R examples | [Lab 03](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_03_GLMs) |
 | 11 | [Computer Lab — GLMs in R](11-lab-glm/) | 2 R examples | [Lab 03](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_03_GLMs) |
-| 12 | [GLM Exercises](12-exercises-glm/) | scripts after class |  |
+| 12 | [GLMs in Practice: Case 02 and Exercises](12-exercises-glm/) | scripts after class |  |
 | 13 | [Midterm Review](13-review-midterm/) | scripts after class |  |
 | 14 | [Midterm Exam](14-midterm-exam/) | exam |  |
 | 15 | [Linear Mixed Models](15-linear-mixed-models/) | 2 R examples | [Lab 04](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_04_Mixed_Models) |
 | 16 | [Estimation and Inference for LMMs](16-lmm-estimation-inference/) | 3 R examples | [Lab 04](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_04_Mixed_Models) |
 | 17 | [Generalized Linear Mixed Models](17-glmm/) | 3 R examples | [Lab 04](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_04_Mixed_Models) |
 | 18 | [Computer Lab — Mixed Models in R](18-lab-mixed-models/) | 1 R example | [Lab 04](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_04_Mixed_Models) |
-| 19 | [Mixed-Model Exercises](19-exercises-mixed-models/) | scripts after class |  |
+| 19 | [Mixed Models in Practice: Case 03 and Seminar 3](19-exercises-mixed-models/) | scripts after class |  |
 | 20 | [Polynomial Regression and Scatterplot Smoothing](20-polynomial-scatterplot-smoothing/) | 3 R examples | [Lab 05](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_05_Smoothing_Splines) |
 | 21 | [Splines](21-splines/) | 3 R examples | [Lab 05](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_05_Smoothing_Splines) |
 | 22 | [Computer Lab — Smoothing and Splines](22-lab-smoothing-splines/) | 2 R examples | [Lab 05](https://github.com/iedaejin/bam-statmod-labs/tree/main/Lab_05_Smoothing_Splines) |

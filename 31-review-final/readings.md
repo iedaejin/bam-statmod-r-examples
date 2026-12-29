@@ -7,13 +7,12 @@ Chapter and section numbers refer to the editions listed in the syllabus; other 
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| — | — | Summaries and exercises of Chapters 11–20; Appendices A and B. |
+| Summaries of Ch. 11–20; Appendices A and B | — | Exercises of Ch. 11–20. |
 
-## Required (revision)
+## Revise
 
 | Source | Sections | Focus |
 |---|---|---|

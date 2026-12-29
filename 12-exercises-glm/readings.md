@@ -1,17 +1,19 @@
 # Session 12 — Readings
 
-**Topic:** GLM exercises
+**Topic:** GLMs in practice: practical case 02 and short exercises (Problems 1, 3 and 5)
 **Faculty:** Prof. Dae-Jin Lee (`daelee@faculty.ie.edu`)
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| — | Ch. 8–10 | Exercises of Chapters 8–10; Section 10.6 (excess zeros) goes beyond the session. |
+| Summaries of Ch. 8–10 | — | Practical case 02. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Sections | Focus |
 |------|----------|-------|

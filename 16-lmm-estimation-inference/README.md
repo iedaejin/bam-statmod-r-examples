@@ -23,9 +23,9 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`16-blup-shrinkage.Rmd`](16-blup-shrinkage.Rmd) · [`.R`](16-blup-shrinkage.R) | BLUPs and shrinkage | — |
-| [`16-gls-ml-reml.Rmd`](16-gls-ml-reml.Rmd) · [`.R`](16-gls-ml-reml.R) | GLS, ML and REML by hand | — |
-| [`16-inference-diagnostics.Rmd`](16-inference-diagnostics.Rmd) · [`.R`](16-inference-diagnostics.R) | Inference and diagnostics for LMMs | — |
+| [`16-blup-shrinkage.Rmd`](16-blup-shrinkage.Rmd) · [`.R`](16-blup-shrinkage.R) | BLUPs and shrinkage | Last time: lines were pulled towards the population line |
+| [`16-gls-ml-reml.Rmd`](16-gls-ml-reml.Rmd) · [`.R`](16-gls-ml-reml.R) | GLS, ML and REML by hand | ML and REML likelihoods for $\sigma_b$ (`sleepstudy`) |
+| [`16-inference-diagnostics.Rmd`](16-inference-diagnostics.Rmd) · [`.R`](16-inference-diagnostics.R) | Inference and diagnostics for LMMs | Worked example 3: testing `Days` in `sleepstudy`; Diagnostics at two levels |
 
 Open `16-lmm-estimation-inference.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 

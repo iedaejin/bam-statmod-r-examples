@@ -7,13 +7,15 @@ Chapter and section numbers refer to the editions below; other editions may numb
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| Ch. 5, 6.1–6.4, 6.7 | — | — |
+| Ch. 5 introduction and summary | — | §5.2–5.6 and three exercises. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Chapters | Focus |
 |------|----------|-------|
@@ -56,4 +58,4 @@ Study guides to the chapters above. They send you to the book; they do not repla
 
 ## Next
 
-**Session 6 — Linear models in practice and model selection.** Read Faraway (2014) Ch. 5, 10, 11 and 14 before class.
+**Session 6 — Linear models in practice and model selection.** Before class: introduction and summary of Chapter 7.

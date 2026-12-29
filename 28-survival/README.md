@@ -23,10 +23,10 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`28-exponential-likelihood.Rmd`](28-exponential-likelihood.Rmd) · [`.R`](28-exponential-likelihood.R) | Likelihood with right censoring: the exponential model | Example 2: veteran data — exponential or Weibull? |
-| [`28-kaplan-meier.Rmd`](28-kaplan-meier.Rmd) · [`.R`](28-kaplan-meier.R) | Kaplan–Meier and the log-rank test | Example 4: Greenwood standard error and interval; Kaplan–Meier on the veteran data |
+| [`28-kaplan-meier.Rmd`](28-kaplan-meier.Rmd) · [`.R`](28-kaplan-meier.R) | Kaplan–Meier and the log-rank test | Kaplan–Meier on the veteran data; Example 4: Greenwood standard error and interval |
 | [`28-cox-model.Rmd`](28-cox-model.Rmd) · [`.R`](28-cox-model.R) | Cox proportional hazards model | Example 6: Cox model for the veteran data |
 | [`28-ph-diagnostics.Rmd`](28-ph-diagnostics.Rmd) · [`.R`](28-ph-diagnostics.R) | Checking proportional hazards and fixing a violation | Is the hazard really proportional? `cox.zph()` |
+| [`28-exponential-likelihood.Rmd`](28-exponential-likelihood.Rmd) · [`.R`](28-exponential-likelihood.R) | Likelihood with right censoring: the exponential model | Example 2: veteran data — exponential or Weibull? |
 
 Open `28-survival.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 

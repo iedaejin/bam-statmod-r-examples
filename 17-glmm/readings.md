@@ -7,13 +7,15 @@ Chapter and section numbers refer to the editions listed in the syllabus; other 
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| Ch. 13 | — | — |
+| Ch. 13 introduction and summary | — | §13.2, §13.8 and three exercises. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Sections | Focus |
 |------|----------|-------|

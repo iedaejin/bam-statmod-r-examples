@@ -5,13 +5,15 @@
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| — | 12.5–12.8, 13.8, 13.11 | Mini-seminars 1–2. |
+| Summaries of Ch. 12–13 | §12.4 | Lab and mini-seminars 1–2. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Text | Sections | Focus |
 |------|----------|-------|
@@ -40,7 +42,7 @@ Upload the `.txt` from `tutorial.Rmd` to Blackboard **before Session 19**.
 
 ## Next
 
-**Session 19 — Mixed-model exercises.** Revise Sessions 15–17.
+**Session 19 — Mixed models in practice.** Practical case 03 (upload the `.Rmd` and HTML before the session) and mini-seminar 3. Revise Sessions 15–17.
 
 ## Reading summaries
 

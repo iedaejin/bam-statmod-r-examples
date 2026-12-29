@@ -8,13 +8,15 @@ Chapter and section numbers refer to the editions listed in the syllabus; other 
 
 ## Class notes
 
-Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
-| Read for this session | Revisit | Note |
+| Before class | Revisit | After class |
 |---|---|---|
-| — | 14.7–14.9, 15.4 | Mini-seminars 4–5. |
+| Summaries of Ch. 14–15 | §14.7, §15.4 | Lab and mini-seminars 4–5. |
 
-## Required
+## Going further (optional)
+
+The class notes are the required reading. The books below are for going further.
+
 
 | Source | Sections | Focus |
 |--------|----------|-------|

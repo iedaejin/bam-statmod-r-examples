@@ -1,14 +1,12 @@
-# Session 12 — GLM Exercises
+# Session 12 — GLMs in Practice: Case 02 and Exercises
 
 Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 ## By the end of this session you should be able to
 
-1. **Choose** a random component, a link and an offset for a described response.
-2. **Derive** the log-likelihood, score and Fisher information of a binomial GLM.
+1. **Defend** a binomial GLM for real data, and a decision based on it (practical case 02).
+2. **Choose** a random component, a link and an offset for a described response.
 3. **Interpret** coefficients as odds ratios, rate ratios and derived quantities (LD50).
-4. **Compute** LR tests, AIC and $\hat\phi$ from printed output, without software.
-5. **Diagnose** a fitted count model and **justify** a remedy.
 
 ## How to follow this session
 
