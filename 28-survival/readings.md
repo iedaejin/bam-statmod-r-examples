@@ -52,7 +52,7 @@ Note on notation: Pawitan parametrises the exponential by its mean $\theta$; we 
 
 ## Next
 
-**Session 29 — Survival in practice and mini-seminar 8.** Bring your laptop with R; read the reading version of the mini-seminar 8 paper and try its Exercise 1.
+**Session 29 — Survival in practice and mini-seminar 8.** Bring your laptop with R; read the reading version of the mini-seminar 8 paper. Its Exercise 1 is solved in class, by hand, guided by the presenting group.
 
 ## Reading summaries
 

@@ -17,7 +17,7 @@ The class notes are the required reading. The books below are for going further.
 
 | Text | Sections | Focus |
 |------|----------|-------|
-| Mini-seminar 8 paper, reading version (Blackboard) | all; attempt Exercise 1 | The partial likelihood, its score and information; bring your answer to Exercise 1 |
+| Mini-seminar 8 paper, reading version (Blackboard) | all, in the week before | The partial likelihood, its score and information. Exercise 1 is solved in class, by hand |
 | Pawitan (2001), *In All Likelihood* | 11.5–11.7 | Censored data, Kaplan–Meier, Cox partial likelihood (revise Session 28) |
 
 ## Optional
