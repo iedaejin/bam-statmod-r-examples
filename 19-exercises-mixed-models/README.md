@@ -6,7 +6,7 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 1. **Choose** fixed or random effects for a described study and **justify** the choice.
 2. **Defend** a linear mixed model for repeated measures and a prediction for a new city (practical case 03).
-3. **Explain** BLUPs and partial pooling, and find the error in a derivation (mini-seminar 3).
+3. **Explain** BLUPs and partial pooling, and check the result with a small hand calculation (mini-seminar 3).
 
 ## How to follow this session
 

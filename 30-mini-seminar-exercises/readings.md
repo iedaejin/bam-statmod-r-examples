@@ -21,7 +21,7 @@ The class notes are the required reading. The books below are for going further.
 
 ## How to prepare
 
-1. For each paper, write down in one line the result it proves and the assumption it needs.
+1. For each paper, write down in one line the result it states and the assumption it needs.
 2. Redo Exercise 1 of each paper without looking at the solution, then check it.
 3. For your own paper, ask yourself what changes if one assumption changes (that is what
    Exercise 2 did; the individual exercise may change a different one).
