@@ -7,7 +7,7 @@ Chapter and section numbers follow the editions in the syllabus.
 
 ## Class notes
 
-Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
 | Read for this session | Revisit | Note |
 |---|---|---|

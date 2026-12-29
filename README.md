@@ -26,7 +26,7 @@ If you missed a class, the session guide, the slides on Blackboard and the scrip
 
 ## Class notes and problem sets
 
-- **Class notes** — [StatMod-class-notes.pdf](class-notes/StatMod-class-notes.pdf): the course as a book (20 chapters + appendices), with every derivation, worked R examples on real data and solved exercises. Each session guide says which chapter to read.
+- **Class notes** — the course as a book (20 chapters + appendices), with every derivation, worked R examples on real data and exercises. The PDF is on Blackboard. Each session guide says which chapter to read.
 - **Problem sets** — one per block, combining theory, R and interpretation. Solutions are released on Blackboard after the deadline.
 
 | Problem set | Block |

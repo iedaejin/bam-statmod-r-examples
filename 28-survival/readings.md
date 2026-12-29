@@ -7,7 +7,7 @@ Section and page numbers are from Pawitan (2001), *In All Likelihood*, Oxford Un
 
 ## Class notes
 
-Section numbers of `StatMod-class-notes.pdf`, the complete reference for the course.
+Section numbers of the class notes (PDF on Blackboard), the complete reference for the course.
 
 | Read for this session | Revisit | Note |
 |---|---|---|
