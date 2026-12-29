@@ -1,6 +1,7 @@
 .Rhistory
 .RData
 *.html
+!docs/**/*.html
 .Rproj.user/
 .DS_Store
 *_files/

@@ -3,7 +3,7 @@
 Statistical Modelling, Bachelor in Applied Mathematics (BAM), IE University, Spring 2027.
 Prof. Dae-Jin Lee, daelee@faculty.ie.edu, IE University — School of Science and Technology.
 
-This repository follows the slides session by session. Each folder has a **session guide** (`README.md`, shown below the file list when you open the folder) with the learning objectives, the readings, the R scripts in the order we use them in class, and exercises to practise afterwards. The slides themselves are on Blackboard.
+This repository follows the slides session by session. Each folder has a **session guide** (`README.md`, shown below the file list when you open the folder) with the learning objectives, the readings, the R scripts in the order we use them in class, and exercises to practise afterwards. The slides themselves are on Blackboard. The knitted reports are on GitHub Pages: https://iedaejin.github.io/bam-statmod-r-examples/
 
 ## Set up once
 
@@ -19,7 +19,7 @@ This repository follows the slides session by session. Each folder has a **sessi
 
 1. **Before class** — open the session folder and read `readings.md`.
 2. **In class** — open the session's `.Rproj` (RStudio then works inside that folder) and run the scripts in the order of the session guide. A slide that says *Follow: r-examples/NN-name.Rmd* tells you which script to run at that point.
-3. **After class** — knit the `.Rmd` files to keep a report of what we did, and try `exercises.md`.
+3. **After class** — knit the `.Rmd` files to keep a report of what we did, and try `exercises.md`. The knitted reports are also on [GitHub Pages](https://iedaejin.github.io/bam-statmod-r-examples/).
 4. **Labs** — the graded computer labs are in [bam-statmod-labs](https://github.com/iedaejin/bam-statmod-labs). Each lab ends with a learnr tutorial whose `.txt` you upload to Blackboard.
 
 If you missed a class, the session guide, the slides on Blackboard and the scripts let you catch up on your own; come to office hours (on request, daelee@faculty.ie.edu) with specific questions.
