@@ -24,8 +24,8 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 | Script | What it does | Used in the slides |
 |---|---|---|
 | [`06-confounding.Rmd`](06-confounding.Rmd) · [`.R`](06-confounding.R) | Confounding, omitted-variable bias and collinearity | Same data, opposite signs: `pop75` in `savings` |
-| [`06-categorical-interactions.Rmd`](06-categorical-interactions.Rmd) · [`.R`](06-categorical-interactions.R) | Categorical predictors, interactions and the hierarchical principle | Factors: parallel lines (`mtcars`, `cyl`); Example 2: coefficients of a factor, ``difference from what?''; Example 3: where the lines cross |
-| [`06-regularization.Rmd`](06-regularization.Rmd) · [`.R`](06-regularization.R) | Ridge, lasso and elastic net with glmnet | Example 5: lasso with cross-validation and fixed folds; Cross-validation guides how much to shrink |
+| [`06-categorical-interactions.Rmd`](06-categorical-interactions.Rmd) · [`.R`](06-categorical-interactions.R) | Categorical predictors, interactions and the hierarchical principle | Factors: parallel lines (`mtcars`, `cyl`); Example 1: coefficients of a factor, ``difference from what?''; Example 2: where the lines cross |
+| [`06-regularization.Rmd`](06-regularization.Rmd) · [`.R`](06-regularization.R) | Ridge, lasso and elastic net with glmnet | Example 4: lasso with cross-validation and fixed folds; Cross-validation guides how much to shrink |
 | [`06-model-selection.Rmd`](06-model-selection.Rmd) · [`.R`](06-model-selection.R) | Model selection with AIC, BIC and Mallows' Cp | — |
 
 Open `06-linear-models-practice-model-selection.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.

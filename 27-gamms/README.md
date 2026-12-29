@@ -1,4 +1,4 @@
-# Session 27 — Generalized Additive Mixed Models
+# Session 27 — Generalised Additive Mixed Models
 
 Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
@@ -24,7 +24,7 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 | Script | What it does | Used in the slides |
 |---|---|---|
 | [`27-random-effects-gam.Rmd`](27-random-effects-gam.Rmd) · [`.R`](27-random-effects-gam.R) | Random effects inside GAMs: Oxboys growth curves | Worked example 2: random intercepts for Oxboys; Worked example 4: building the Oxboys model step by step; Population and subject curves |
-| [`27-smoother-mixed-model.Rmd`](27-smoother-mixed-model.Rmd) · [`.R`](27-smoother-mixed-model.R) | A penalized spline is a mixed model | What the columns of $Z$ look like |
+| [`27-smoother-mixed-model.Rmd`](27-smoother-mixed-model.Rmd) · [`.R`](27-smoother-mixed-model.R) | A penalized spline is a mixed model | What the columns of $Z$ look like (optional) |
 | [`27-gamm-correlation.Rmd`](27-gamm-correlation.Rmd) · [`.R`](27-gamm-correlation.R) | gamm(): the $gam and $lme parts, and correlated residuals | Worked example 5: reading a `gamm()` fit; Worked example 6: daily ozone with AR(1) errors |
 
 Open `27-gamms.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.

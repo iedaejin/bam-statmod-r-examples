@@ -1,4 +1,4 @@
-# Session 17 — Generalized Linear Mixed Models
+# Session 17 — Generalised Linear Mixed Models
 
 Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
@@ -25,7 +25,7 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 |---|---|---|
 | [`17-cbpp-glmm.Rmd`](17-cbpp-glmm.Rmd) · [`.R`](17-cbpp-glmm.R) | A binomial GLMM: cbpp | Worked example 3: `cbpp` with `glmer` |
 | [`17-marginal-vs-conditional.Rmd`](17-marginal-vs-conditional.Rmd) · [`.R`](17-marginal-vs-conditional.R) | Conditional vs marginal effects in a logistic GLMM | Conditional and marginal curves |
-| [`17-poisson-olre.Rmd`](17-poisson-olre.Rmd) · [`.R`](17-poisson-olre.R) | Poisson GLMM with an observation-level random effect | Worked example 5: ticks on grouse chicks (`grouseticks`) |
+| [`17-poisson-olre.Rmd`](17-poisson-olre.Rmd) · [`.R`](17-poisson-olre.R) | Poisson GLMM with an observation-level random effect | Worked example 5: ticks on grouse chicks (`grouseticks`) (optional) |
 
 Open `17-glmm.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 

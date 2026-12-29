@@ -1,4 +1,4 @@
-# Session 4 — Lab 01 — MLE in R
+# Session 4 — Computer Lab — Maximum Likelihood in R
 
 Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 

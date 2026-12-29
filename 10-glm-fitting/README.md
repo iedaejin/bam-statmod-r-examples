@@ -1,4 +1,4 @@
-# Session 10 — Fitting Generalized Linear Models
+# Session 10 — Fitting Generalised Linear Models
 
 Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
@@ -23,7 +23,7 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`10-overdispersion-quine.Rmd`](10-overdispersion-quine.Rmd) · [`.R`](10-overdispersion-quine.R) | Overdispersion: school absences | A count response with too much variation; Worked example 3: how bad is Poisson for `quine`?; Overdispersion changes which effects look precise; Which variance function? |
+| [`10-overdispersion-quine.Rmd`](10-overdispersion-quine.Rmd) · [`.R`](10-overdispersion-quine.R) | Overdispersion: school absences | A count response with too much variation; Worked example 2: how bad is Poisson for `quine`?; Overdispersion changes which effects look precise; Which variance function? |
 | [`10-irls-by-hand.Rmd`](10-irls-by-hand.Rmd) · [`.R`](10-irls-by-hand.R) | IRLS by hand | Worked example 1 (cont.): convergence |
 | [`10-residuals.Rmd`](10-residuals.Rmd) · [`.R`](10-residuals.R) | Residuals for GLMs | Binary data: residual bands are not misfit |
 | [`10-deviance-inference.Rmd`](10-deviance-inference.Rmd) · [`.R`](10-deviance-inference.R) | Likelihood inference and deviance | — |

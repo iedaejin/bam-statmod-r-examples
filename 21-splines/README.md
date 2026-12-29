@@ -23,9 +23,9 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`21-regression-splines.Rmd`](21-regression-splines.Rmd) · [`.R`](21-regression-splines.R) | Regression splines: truncated powers, bs() and ns() | Worked example 2 (R): how many knots? |
+| [`21-regression-splines.Rmd`](21-regression-splines.Rmd) · [`.R`](21-regression-splines.R) | Regression splines: truncated powers, bs() and ns() | Worked example 1 (R): how many knots? (optional) |
 | [`21-smoothing-splines.Rmd`](21-smoothing-splines.Rmd) · [`.R`](21-smoothing-splines.R) | Smoothing splines and penalized truncated power splines | Smoothing splines on `mcycle` |
-| [`21-bsplines-psplines.Rmd`](21-bsplines-psplines.Rmd) · [`.R`](21-bsplines-psplines.R) | B-splines and P-splines from scratch | Worked example 5 (R): P-spline on `mcycle`; Worked example 6 (R): hand-coded P-spline against `mgcv` |
+| [`21-bsplines-psplines.Rmd`](21-bsplines-psplines.Rmd) · [`.R`](21-bsplines-psplines.R) | B-splines and P-splines from scratch | Worked example 4 (R): P-spline on `mcycle`; Worked example 5 (R): hand-coded P-spline against `mgcv` |
 
 Open `21-splines.Rproj` first, so that RStudio works inside this folder (never use `setwd()`). Each `.Rmd` has a matching `.R` with the same code: knit the `.Rmd` for a report, or run the `.R` line by line during class.
 

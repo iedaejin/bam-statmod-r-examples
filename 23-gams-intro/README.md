@@ -1,4 +1,4 @@
-# Session 23 — Introduction to Generalized Additive Models
+# Session 23 — Introduction to Generalised Additive Models
 
 Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
@@ -23,7 +23,7 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
 | Script | What it does | Used in the slides |
 |---|---|---|
-| [`23-backfitting.Rmd`](23-backfitting.Rmd) · [`.R`](23-backfitting.R) | Backfitting an additive model by hand | Backfitting converges to the joint penalized fit |
+| [`23-backfitting.Rmd`](23-backfitting.Rmd) · [`.R`](23-backfitting.R) | Backfitting an additive model by hand | Backfitting converges to the joint penalised fit |
 | [`23-gam-motivation.Rmd`](23-gam-motivation.Rmd) · [`.R`](23-gam-motivation.R) | Why additive models? LM residuals on airquality | Example 2: reading `summary(m_log)` |
 | [`23-first-gams.Rmd`](23-first-gams.Rmd) · [`.R`](23-first-gams.R) | First GAMs with mgcv: Gaussian, Gamma and binomial | — |
 

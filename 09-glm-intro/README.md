@@ -1,4 +1,4 @@
-# Session 9 — Introduction to Generalized Linear Models
+# Session 9 — Introduction to Generalised Linear Models
 
 Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 
