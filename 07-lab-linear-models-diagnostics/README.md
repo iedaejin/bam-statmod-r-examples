@@ -23,7 +23,7 @@ Statistical Modelling (BAM), IE University, Spring 2027 · Prof. Dae-Jin Lee
 | Script | What it does | Used in the slides |
 |---|---|---|
 | [`07-lab-part1-savings.Rmd`](07-lab-part1-savings.Rmd) · [`.R`](07-lab-part1-savings.R) | Lab 02 walk-through, Part 1: inference and diagnostics | Setup; Fit the savings model and test a predictor block; Part 1.3: the four default diagnostic plots; Separate unusual predictors, unusual responses and influence; Part 1.5: collinearity |
-| [`07-lab-part2-prostate.Rmd`](07-lab-part2-prostate.Rmd) · [`.R`](07-lab-part2-prostate.R) | Lab 02 walk-through, Part 2: selection and the lasso | Part 2.1: split, then step with AIC and BIC; Part 2.2: lasso with fixed folds; Evaluate every model on the same untouched test rows |
+| [`07-lab-part2-prostate.Rmd`](07-lab-part2-prostate.Rmd) · [`.R`](07-lab-part2-prostate.R) | Lab 02 walk-through, Part 2: selection and the lasso | Setup; Part 2.1: split, then step with AIC and BIC; Part 2.2: lasso with fixed folds; Evaluate every model on the same untouched test rows |
 
 The scripts read the CSV files in [`data/`](data/) with relative paths.
 
